@@ -1,0 +1,2228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mediflex Product Knowledge &amp; Sales Training Guide</title>
+<style>
+:root{
+  --green:#1a7f37; --green-bg:#e6f4ea; --green-bd:#a6d8b8;
+  --yellow:#946200; --yellow-bg:#fff8e1; --yellow-bd:#f0d488;
+  --red:#b3261e; --red-bg:#fdecea; --red-bd:#f3b7b1;
+  --blue:#0b5fff; --blue-bg:#e8f0fe; --blue-bd:#b7cdfb;
+  --ink:#1c2430; --sub:#5b6472; --line:#e3e7ee;
+  --paper:#ffffff; --bg:#f4f6f9; --accent:#0b5fff; --accent-dk:#083ea8;
+  --sidebar-w:280px;
+  --radius:12px;
+  font-size:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.55;
+}
+a{color:var(--accent); text-decoration:none;}
+a:hover{text-decoration:underline;}
+img{max-width:100%;}
+
+/* ---------- Layout ---------- */
+#sidebar{
+  position:fixed; top:0; left:0; width:var(--sidebar-w); height:100vh;
+  background:#101826; color:#cfd8e6; overflow-y:auto; z-index:50;
+  padding:18px 14px 60px; transition:transform .25s ease;
+}
+#sidebar h2{color:#fff; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; margin:18px 0 6px; opacity:.65;}
+#sidebar h2:first-child{margin-top:4px;}
+#sidebar a{display:block; color:#cfd8e6; padding:6px 8px; border-radius:8px; font-size:.87rem;}
+#sidebar a:hover{background:#1c2740; text-decoration:none; color:#fff;}
+#sidebar a.sub{padding-left:20px; font-size:.82rem; opacity:.85;}
+.brand{display:flex; align-items:center; gap:10px; padding:4px 6px 14px; border-bottom:1px solid #24304a; margin-bottom:6px;}
+.brand-badge{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#0b5fff,#28c7c7);display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:1.1rem;}
+.brand-text b{color:#fff; display:block; font-size:.95rem;}
+.brand-text span{font-size:.72rem; color:#8fa0bd;}
+
+#menuToggle{
+  position:fixed; top:14px; left:14px; z-index:60; display:none;
+  background:#101826; color:#fff; border:none; border-radius:8px; width:42px;height:42px;
+  font-size:1.2rem; cursor:pointer;
+}
+
+main{margin-left:var(--sidebar-w); padding:0;}
+.wrap{max-width:980px; margin:0 auto; padding:48px 40px 90px;}
+
+/* ---------- Cover ---------- */
+.cover{
+  min-height:100vh; display:flex; flex-direction:column; justify-content:center;
+  background:radial-gradient(circle at 15% 20%,#123a8f 0%, #0b1f4d 55%, #06122b 100%);
+  color:#fff; padding:60px; position:relative; overflow:hidden;
+}
+.cover::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 85% 80%, rgba(40,199,199,.25), transparent 45%),
+  radial-gradient(circle at 90% 10%, rgba(11,95,255,.35), transparent 40%);}
+.cover-inner{position:relative; z-index:2; max-width:760px;}
+.cover .tag{display:inline-block; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); padding:6px 14px; border-radius:999px; font-size:.78rem; letter-spacing:.06em; text-transform:uppercase; margin-bottom:22px;}
+.cover h1{font-size:2.9rem; line-height:1.12; margin:0 0 16px; font-weight:800;}
+.cover h1 span{color:#5cd6d6;}
+.cover p.lead{font-size:1.15rem; color:#d7e0f5; max-width:620px; margin:0 0 30px;}
+.cover-meta{display:flex; gap:26px; flex-wrap:wrap; margin-top:20px;}
+.cover-meta div{border-left:3px solid #5cd6d6; padding-left:12px;}
+.cover-meta div b{display:block; font-size:.95rem;}
+.cover-meta div span{font-size:.78rem; color:#9fb0d1;}
+.scrolldown{position:absolute; bottom:28px; left:60px; color:#9fb0d1; font-size:.8rem; z-index:2;}
+
+/* ---------- Typography ---------- */
+h1.page-title{font-size:2rem; margin:0 0 6px;}
+.chapter-kicker{text-transform:uppercase; letter-spacing:.08em; font-size:.78rem; color:var(--accent); font-weight:700; margin-bottom:6px;}
+h2{font-size:1.5rem; margin:44px 0 14px; padding-top:10px; border-top:1px solid var(--line);}
+section.chapter > h2:first-of-type{border-top:none; padding-top:0;}
+h3{font-size:1.18rem; margin:30px 0 10px; color:#12213f;}
+h4{font-size:1rem; margin:22px 0 8px;}
+p{margin:0 0 14px;}
+.subtle{color:var(--sub);}
+ul,ol{margin:0 0 14px; padding-left:22px;}
+li{margin-bottom:5px;}
+.lede{font-size:1.08rem; color:#3a4454;}
+
+/* ---------- Callout boxes ---------- */
+.box{border-radius:var(--radius); padding:16px 18px; margin:18px 0; border:1px solid; position:relative;}
+.box .box-label{font-weight:800; font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; display:flex; align-items:center; gap:6px; margin-bottom:6px;}
+.box.remember{background:var(--yellow-bg); border-color:var(--yellow-bd); color:#5a4200;}
+.box.remember .box-label{color:var(--yellow);}
+.box.watch{background:var(--red-bg); border-color:var(--red-bd); color:#5c1712;}
+.box.watch .box-label{color:var(--red);}
+.box.tip{background:var(--green-bg); border-color:var(--green-bd); color:#0f4223;}
+.box.tip .box-label{color:var(--green);}
+.box.info{background:var(--blue-bg); border-color:var(--blue-bd); color:#0a2a6b;}
+.box.info .box-label{color:var(--blue);}
+.box p:last-child{margin-bottom:0;}
+
+/* ---------- Product family map / category map ---------- */
+.map{display:flex; flex-wrap:wrap; gap:14px; margin:20px 0;}
+.map .root{background:#101826; color:#fff; padding:14px 18px; border-radius:10px; font-weight:700; width:100%; text-align:center;}
+.map .branch{background:#fff; border:2px solid var(--accent); border-radius:10px; padding:12px 14px; flex:1 1 200px; min-width:180px;}
+.map .branch b{display:block; color:var(--accent-dk); margin-bottom:6px; font-size:.95rem;}
+.map .branch ul{margin:0; padding-left:18px; font-size:.86rem; color:#3a4454;}
+.map-arrow{width:100%; text-align:center; color:#9fb0d1; font-size:1.1rem;}
+
+.tree{font-family:inherit; background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:18px 22px; margin:18px 0;}
+.tree .t-root{font-weight:800; color:var(--accent-dk); font-size:1.02rem;}
+.tree ul{list-style:none; padding-left:22px; border-left:2px dashed #c7d2e6; margin-top:8px;}
+.tree li{position:relative; padding:4px 0 4px 14px;}
+.tree li::before{content:"→"; position:absolute; left:-6px; color:var(--accent);}
+.tree li b{color:#12213f;}
+
+/* ---------- Product cards ---------- */
+.card-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin:20px 0;}
+.pcard{background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:0 1px 2px rgba(20,30,60,.04);}
+.pcard-head{padding:16px 18px 12px; border-bottom:1px solid var(--line); display:flex; gap:12px; align-items:flex-start;}
+.swatch{width:46px;height:46px;border-radius:10px;flex:0 0 auto; display:flex; align-items:center; justify-content:center; font-size:1.3rem; color:#fff; font-weight:700;}
+.pcard-head h4{margin:0 0 2px; font-size:1.02rem; color:#101826;}
+.pcard-head .meta{font-size:.78rem; color:var(--sub);}
+.pcard-body{padding:14px 18px;}
+.pill-row{display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 4px;}
+.pill{background:#eef2fb; color:#294a8f; font-size:.72rem; padding:3px 9px; border-radius:999px; font-weight:600;}
+.pill.pack{background:#eafaf0; color:#0f7a3f;}
+.pill.price{background:#fff2e0; color:#a15a00;}
+.pill.sku{background:#f1eefb; color:#5b2ea6;}
+dl.specs{display:grid; grid-template-columns:auto 1fr; gap:4px 12px; font-size:.86rem; margin:10px 0;}
+dl.specs dt{color:var(--sub); font-weight:600;}
+dl.specs dd{margin:0;}
+.pcard-body h5{font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--sub); margin:14px 0 6px;}
+.pcard-body ul{font-size:.9rem; margin:0 0 8px; padding-left:18px;}
+.reco{background:#f4f8ff; border-left:3px solid var(--accent); padding:8px 12px; font-size:.87rem; font-style:italic; border-radius:0 8px 8px 0; margin-top:10px;}
+.needs-verify{color:var(--red); font-weight:700;}
+
+/* ---------- Tables ---------- */
+.table-wrap{overflow-x:auto; margin:18px 0;}
+table{border-collapse:collapse; width:100%; background:#fff; font-size:.88rem;}
+table caption{text-align:left; font-size:.8rem; color:var(--sub); padding-bottom:6px;}
+th,td{border:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top;}
+th{background:#101826; color:#fff; font-weight:600; font-size:.8rem; text-transform:uppercase; letter-spacing:.03em;}
+tr:nth-child(even) td{background:#f8fafc;}
+td.num{text-align:right; font-variant-numeric:tabular-nums;}
+.best{background:#e6f4ea !important; font-weight:700;}
+
+/* ---------- Quiz engine ---------- */
+.quiz-item{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; margin:14px 0;}
+.quiz-tag{display:inline-block; font-size:.68rem; text-transform:uppercase; letter-spacing:.05em; background:#eef2fb; color:#294a8f; padding:2px 9px; border-radius:999px; margin-bottom:8px; font-weight:700;}
+.quiz-q{font-weight:600; margin:0 0 12px; color:#12213f;}
+.quiz-options{display:flex; flex-direction:column; gap:8px;}
+.quiz-opt{text-align:left; background:#f6f8fb; border:1.5px solid var(--line); border-radius:9px; padding:9px 13px; cursor:pointer; font-size:.92rem; font-family:inherit; transition:.15s;}
+.quiz-opt:hover:not(:disabled){border-color:var(--accent); background:#eef4ff;}
+.quiz-opt:disabled{cursor:default;}
+.quiz-opt.opt-correct{background:var(--green-bg); border-color:var(--green); color:#0f4223; font-weight:700;}
+.quiz-opt.opt-wrong{background:var(--red-bg); border-color:var(--red); color:#5c1712;}
+.quiz-checks{display:flex; flex-direction:column; gap:7px; margin-bottom:10px;}
+.quiz-checks label{display:flex; gap:8px; align-items:center; font-size:.92rem; background:#f6f8fb; padding:8px 12px; border-radius:9px; border:1.5px solid var(--line); cursor:pointer;}
+.quiz-btn{background:var(--accent); color:#fff; border:none; padding:8px 18px; border-radius:8px; font-weight:600; cursor:pointer; font-size:.87rem;}
+.quiz-btn:hover{background:var(--accent-dk);}
+.quiz-feedback{margin-top:12px; padding:10px 14px; border-radius:9px; font-size:.9rem; display:none;}
+.quiz-feedback.show{display:block;}
+.quiz-feedback.ok{background:var(--green-bg); border:1px solid var(--green-bd); color:#0f4223;}
+.quiz-feedback.bad{background:var(--red-bg); border:1px solid var(--red-bd); color:#5c1712;}
+.quiz-feedback .fb-title{font-weight:800; margin-bottom:3px;}
+.quiz-checks label.chk-correct{background:var(--green-bg); border-color:var(--green);}
+.quiz-checks label.chk-missed{background:var(--yellow-bg); border-color:var(--yellow);}
+.quiz-checks label.chk-wrong{background:var(--red-bg); border-color:var(--red);}
+
+.review-block{background:#eef2fb; border-radius:var(--radius); padding:4px 22px 10px; margin:26px 0;}
+.review-block > .rb-title{font-weight:800; color:var(--accent-dk); padding-top:16px; font-size:1.05rem;}
+
+.scenario{background:#fff; border-left:4px solid var(--accent); border-radius:0 var(--radius) var(--radius) 0; padding:14px 18px; margin:14px 0; border:1px solid var(--line); border-left-width:4px;}
+.scenario .says{font-style:italic; color:#12213f; background:#f6f8fb; border-radius:8px; padding:10px 14px; margin:8px 0 12px;}
+.scenario .says::before{content:"\201C"; font-weight:800; color:var(--accent); margin-right:2px;}
+
+/* progress bar for final assessment */
+#scoreBar{height:10px; background:#e3e7ee; border-radius:99px; overflow:hidden; margin:14px 0;}
+#scoreFill{height:100%; width:0%; background:linear-gradient(90deg,#0b5fff,#28c7c7); transition:width .4s;}
+#scoreResult{display:none; margin-top:16px;}
+#scoreResult.show{display:block;}
+.tier{font-size:1.3rem; font-weight:800; margin-bottom:4px;}
+
+/* Glossary */
+.glossary dt{font-weight:800; color:var(--accent-dk); margin-top:14px;}
+.glossary dd{margin:2px 0 0;}
+.glossary dd .why{color:var(--sub); font-size:.87rem;}
+
+footer.doc-foot{text-align:center; color:var(--sub); font-size:.82rem; padding:30px 0 10px;}
+
+@media (max-width:900px){
+  #sidebar{transform:translateX(-100%);}
+  #sidebar.open{transform:translateX(0);}
+  #menuToggle{display:block;}
+  main{margin-left:0;}
+  .wrap{padding:70px 18px 60px;}
+  .cover{padding:80px 24px 40px;}
+  .cover h1{font-size:2.1rem;}
+}
+
+/* ================= Animation & Visual Enhancements ================= */
+
+/* Scroll progress bar */
+#progressBar{position:fixed; top:0; left:0; width:100%; height:4px; background:rgba(11,95,255,.08); z-index:80;}
+#progressFill{height:100%; width:0%; background:linear-gradient(90deg,#0b5fff,#28c7c7); transition:width .08s linear;}
+
+/* Back to top button */
+#backToTop{
+  position:fixed; right:22px; bottom:22px; z-index:70; width:46px; height:46px; border-radius:50%;
+  background:#101826; color:#fff; border:none; font-size:1.2rem; cursor:pointer;
+  box-shadow:0 6px 18px rgba(10,20,40,.28); opacity:0; transform:translateY(14px) scale(.9); pointer-events:none;
+  transition:opacity .3s ease, transform .3s ease, background .2s ease;
+}
+#backToTop.show{opacity:1; transform:translateY(0) scale(1); pointer-events:auto;}
+#backToTop:hover{background:var(--accent);}
+
+/* Sidebar active link */
+#sidebar a.active{background:linear-gradient(90deg,rgba(11,95,255,.35),rgba(40,199,199,.12)); color:#fff; font-weight:700; box-shadow:inset 3px 0 0 #28c7c7;}
+
+/* Cover floating blobs */
+.cover{position:relative;}
+.blob{position:absolute; border-radius:50%; filter:blur(50px); opacity:.55; z-index:1; pointer-events:none;}
+.blob1{width:340px;height:340px; background:radial-gradient(circle,#28c7c7,transparent 70%); top:-60px; right:8%; animation:floatA 13s ease-in-out infinite;}
+.blob2{width:260px;height:260px; background:radial-gradient(circle,#0b5fff,transparent 70%); bottom:-40px; right:28%; animation:floatB 16s ease-in-out infinite;}
+.blob3{width:200px;height:200px; background:radial-gradient(circle,#5cd6d6,transparent 70%); top:35%; left:6%; animation:floatC 11s ease-in-out infinite;}
+@keyframes floatA{0%,100%{transform:translate(0,0) scale(1);} 50%{transform:translate(-30px,25px) scale(1.08);}}
+@keyframes floatB{0%,100%{transform:translate(0,0) scale(1);} 50%{transform:translate(24px,-20px) scale(0.95);}}
+@keyframes floatC{0%,100%{transform:translate(0,0) scale(1);} 50%{transform:translate(18px,18px) scale(1.1);}}
+@media (prefers-reduced-motion: reduce){ .blob{animation:none;} }
+
+/* Cover entrance animation (plays immediately, not scroll-triggered) */
+.cover .reveal{opacity:0; transform:translateY(16px); animation:coverIn .8s ease forwards;}
+.cover .tag.reveal{animation-delay:.05s;}
+.cover h1.reveal{animation-delay:.18s;}
+.cover p.lead.reveal{animation-delay:.32s;}
+.cover .cover-meta.reveal{animation-delay:.46s;}
+@keyframes coverIn{to{opacity:1; transform:translateY(0);}}
+
+/* Stats strip */
+.stats-strip{
+  display:flex; flex-wrap:wrap; justify-content:center; gap:0; background:#101826; position:relative; z-index:2;
+  border-bottom:1px solid #24304a; padding:26px 20px;
+}
+.stat{flex:1 1 160px; text-align:center; padding:10px 18px; border-right:1px solid #24304a;}
+.stat:last-child{border-right:none;}
+.stat-num{display:block; font-size:2.1rem; font-weight:800; color:#5cd6d6; font-variant-numeric:tabular-nums;}
+.stat-label{display:block; font-size:.78rem; color:#9fb0d1; text-transform:uppercase; letter-spacing:.05em; margin-top:4px;}
+
+/* Scroll-reveal for content blocks */
+.reveal-up{opacity:0; transform:translateY(24px); transition:opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1);}
+.reveal-up.in-view{opacity:1; transform:translateY(0);}
+.card-grid .reveal-up:nth-child(1){transition-delay:.02s;}
+.card-grid .reveal-up:nth-child(2){transition-delay:.10s;}
+.card-grid .reveal-up:nth-child(3){transition-delay:.18s;}
+.card-grid .reveal-up:nth-child(4){transition-delay:.26s;}
+.card-grid .reveal-up:nth-child(5){transition-delay:.34s;}
+
+/* Product image media on cards */
+.pcard{transition:transform .3s ease, box-shadow .3s ease;}
+.pcard:hover{transform:translateY(-5px); box-shadow:0 14px 30px rgba(20,30,60,.12);}
+.pcard-media{
+  position:relative; height:190px; background:linear-gradient(160deg,#eef2fb,#f7f9fc);
+  display:flex; align-items:center; justify-content:center; overflow:hidden; border-bottom:1px solid var(--line);
+}
+.pcard-media img{
+  width:100%; height:100%; object-fit:contain; padding:16px; transition:transform .5s ease;
+  background:#fff;
+}
+.pcard:hover .pcard-media img{transform:scale(1.08);}
+.pcard-media::after{
+  content:"Photo: mediflex.com.au"; position:absolute; bottom:6px; right:8px; font-size:.62rem;
+  color:#8493ab; background:rgba(255,255,255,.75); padding:1px 6px; border-radius:6px; letter-spacing:.02em;
+}
+.pcard-media.img-fallback img{display:none;}
+.pcard-media.img-fallback::before{
+  content:"🖼️"; font-size:2.6rem; opacity:.32;
+}
+.pcard-media.img-fallback::after{content:"Photo unavailable — see product link below";}
+
+/* Quiz feedback pop animation */
+.quiz-feedback.show{animation:popIn .35s cubic-bezier(.26,1.4,.4,1);}
+@keyframes popIn{0%{opacity:0; transform:scale(.96) translateY(4px);} 100%{opacity:1; transform:scale(1) translateY(0);}}
+.quiz-opt.opt-correct, .quiz-opt.opt-wrong{animation:popIn .3s ease;}
+
+/* Button micro-interaction */
+.quiz-btn, #submitAssessment{transition:transform .15s ease, background .2s ease;}
+.quiz-btn:active, #submitAssessment:active{transform:scale(.96);}
+
+/* Sidebar link hover polish */
+#sidebar a{transition:background .18s ease, color .18s ease, padding-left .18s ease;}
+#sidebar a:hover{padding-left:12px;}
+
+/* Table row hover */
+tr{transition:background .15s ease;}
+table tr:hover td{background:#eef4ff;}
+
+/* Chapter kicker underline animation */
+.chapter-kicker{position:relative; display:inline-block;}
+.chapter-kicker::after{content:""; display:block; width:34px; height:2px; background:var(--accent); margin-top:6px; border-radius:2px; animation:growLine .6s ease forwards; transform-origin:left;}
+@keyframes growLine{from{transform:scaleX(0);} to{transform:scaleX(1);}}
+
+@media (max-width:900px){
+  .stat{flex:1 1 45%; border-right:none; border-bottom:1px solid #24304a;}
+  .blob{display:none;}
+}
+</style>
+</head>
+<body>
+
+<div id="progressBar"><div id="progressFill"></div></div>
+<button id="backToTop" aria-label="Back to top">&#8593;</button>
+
+<button id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+<nav id="sidebar">
+  <div class="brand">
+    <div class="brand-badge">M</div>
+    <div class="brand-text"><b>Mediflex Academy</b><span>New Employee Training</span></div>
+  </div>
+  <a href="#cover">Cover</a>
+  <a href="#howtouse">How To Use This Guide</a>
+  <h2>Foundations</h2>
+  <a href="#ch1">1. Welcome to the Range</a>
+  <a href="#ch2">2. Reading Our Products</a>
+  <h2>Category Chapters</h2>
+  <a href="#ch3">3. Gloves</a>
+  <a href="#ch3-nitrile" class="sub">3.1 Nitrile</a>
+  <a href="#ch3-latex" class="sub">3.2 Latex</a>
+  <a href="#ch3-vinyl" class="sub">3.3 Vinyl &amp; Polyethylene</a>
+  <a href="#ch3-specialty" class="sub">3.4 Polychloroprene, Sterile &amp; Gauntlet</a>
+  <a href="#ch4">4. Protective Apparel</a>
+  <a href="#ch5">5. Medical Equipment &amp; Lab</a>
+  <a href="#ch6">6. Wound Care, Hygiene &amp; Consumables</a>
+  <h2>Apply It</h2>
+  <a href="#ch7">7. Price Knowledge Hub</a>
+  <a href="#ch8">8. Which Product Do I Recommend?</a>
+  <h2>Assess &amp; Reference</h2>
+  <a href="#final">Final Assessment</a>
+  <a href="#cheatsheet">Product Cheat Sheet</a>
+  <a href="#glossary">Glossary</a>
+  <a href="#sources">Sources &amp; Data Quality</a>
+</nav>
+
+<main>
+
+<section class="cover" id="cover">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="cover-inner">
+    <span class="tag reveal">New Employee Training Course</span>
+    <h1 class="reveal">Mediflex Product Knowledge &amp; <span>Sales Training Guide</span></h1>
+    <p class="lead reveal">A self-paced course that takes you from "I don't know this product" to "I can confidently explain it, compare it, and recommend the right one to a customer" &mdash; built entirely from what's published on mediflex.com.au.</p>
+    <div class="cover-meta reveal">
+      <div><b>Store researched</b><span>mediflex.com.au</span></div>
+      <div><b>Information checked</b><span>18 August 2026</span></div>
+      <div><b>Categories covered</b><span>Gloves &middot; Apparel &middot; Medical Equipment &middot; Wound Care &amp; Consumables</span></div>
+      <div><b>Format</b><span>Interactive HTML &mdash; works on GitHub Pages</span></div>
+    </div>
+  </div>
+  <div class="scrolldown">&#8595; Scroll or use the menu to begin</div>
+</section>
+
+<div class="stats-strip">
+  <div class="stat"><span class="stat-num" data-count="90">0</span><span class="stat-label">Products Researched</span></div>
+  <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">Glove Types Covered</span></div>
+  <div class="stat"><span class="stat-num" data-count="50" data-suffix="+">0</span><span class="stat-label">Interactive Questions</span></div>
+  <div class="stat"><span class="stat-num" data-count="25">0</span><span class="stat-label">Question Final Exam</span></div>
+  <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">Chapters To Master</span></div>
+</div>
+
+<div class="wrap" id="howtouse">
+<div class="chapter-kicker">Before You Start</div>
+<h1 class="page-title">How To Use This Training Guide</h1>
+<p class="lede">This is not a product catalogue &mdash; it is a course. Work through it in order the first time. Every chapter follows the same learning path:</p>
+
+<div class="tree">
+  <div class="t-root">Learning Path</div>
+  <ul>
+    <li><b>SEE IT</b> &mdash; meet the product category and its product family map</li>
+    <li><b>UNDERSTAND IT</b> &mdash; learn what each product type is and does</li>
+    <li><b>COMPARE IT</b> &mdash; study side-by-side tables and substitute relationships</li>
+    <li><b>PRACTICE IT</b> &mdash; answer knowledge checks the moment you learn something</li>
+    <li><b>TEST IT</b> &mdash; complete the category quiz and, at the end, the Final Assessment</li>
+    <li><b>USE IT WITH CUSTOMERS</b> &mdash; apply it in the realistic customer scenarios</li>
+  </ul>
+</div>
+
+<h3>How to read the colour coding</h3>
+<div class="card-grid">
+  <div class="box tip"><div class="box-label">🟢 Green</div>Recommended option, correct quiz answer, or a genuine advantage.</div>
+  <div class="box remember"><div class="box-label">🟡 Yellow</div>Something important to remember or consider before recommending.</div>
+  <div class="box watch"><div class="box-label">🔴 Red</div>A warning, limitation, or an incorrect quiz answer.</div>
+  <div class="box info"><div class="box-label">🔵 Blue</div>Neutral technical or product information.</div>
+</div>
+
+<h3>How the quizzes work</h3>
+<p>Every quiz on this page is genuinely interactive &mdash; click an option or tick your boxes and press <em>Check</em>, and you'll get instant feedback with the correct answer and a short explanation. Nothing is graded until you click. Your answers are kept in your browser only for this viewing session (this page does not save or transmit any data).</p>
+
+<div class="box info"><div class="box-label">🔵 Data Honesty Policy</div>
+<p>Everything in this guide was gathered directly from <a href="https://www.mediflex.com.au/" target="_blank" rel="noopener">mediflex.com.au</a> on 18 August 2026. Where the website did not state something (a spec, a certification, a price), this guide says so explicitly &mdash; it never guesses. Look for <span class="needs-verify">Needs Verification</span> flags and "Information not available on the provided website" notes throughout. A full source list is in the final chapter.</p>
+</div>
+
+<div class="box watch"><div class="box-label">🔴 Stock Status Note</div>
+<p>At the time of research, a large share of Mediflex's catalogue &mdash; including many featured gloves, gowns, and aprons &mdash; was showing as <b>Sold Out</b> on the website. This guide still teaches you these products because stock rotates constantly and you need to know them regardless of today's stock level. Always check live availability before promising a customer a product.</p>
+</div>
+</div>
+
+<section class="chapter" id="ch1">
+<div class="chapter-kicker">Chapter 1</div>
+<h1 class="page-title">Welcome to the Mediflex Product Range</h1>
+<p class="lede">Mediflex Industries is an Australian-owned manufacturer, importer and distributor of medical, healthcare and PPE consumables, established in <b>1994</b> and headquartered in Kingsgrove, NSW. The company has operated for over 30 years, supplies government health departments, corporations and the education sector, and distributes nationwide across Australia.</p>
+
+<div class="box info"><div class="box-label">🔵 Company Snapshot (from mediflex.com.au/pages/about-us)</div>
+<p><b>Founded:</b> 1994 &middot; <b>Ownership:</b> Australian-owned &middot; <b>HQ:</b> Kingsgrove, NSW &middot; <b>Reach:</b> Multi-state distribution, government and corporate contracts &middot; <b>Stated values:</b> continuous improvement, sustainability, ethical business practice, innovation, integrity and care.</p>
+</div>
+
+<h2>What the Store Sells</h2>
+<p>Mediflex's range is built around <b>five customer needs</b>: protecting hands, protecting bodies, examining and diagnosing patients, treating wounds, and managing hygiene/continence. Everything in the catalogue supports one of those needs. As a new team member, you don't need to memorise every SKU &mdash; you need to know which shelf (category) solves which customer problem, and then the handful of products inside that shelf that come up again and again.</p>
+
+<h2>Product Family Map</h2>
+<p>This is the map you'll use throughout the course. Each branch below becomes its own chapter.</p>
+<div class="map">
+  <div class="root">Mediflex Product Range</div>
+  <div class="branch"><b>🧤 Gloves</b>
+    <ul><li>Nitrile (PF, Accelerator-Free, Long Cuff, Black, Blue)</li><li>Latex (Powdered, Powder-Free, Long Cuff)</li><li>Vinyl (Economy, Premium)</li><li>Polyethylene</li><li>Polychloroprene / Neoprene</li><li>Sterile (Latex, Nitrile)</li><li>Gauntlet (extended cuff)</li></ul>
+  </div>
+  <div class="branch"><b>🥼 Protective Apparel</b>
+    <ul><li>Aprons</li><li>Gowns (Isolation, Protector, Thumb Loop)</li><li>Headwear (Caps, Masks, Eye Protection)</li><li>Clothing Protection (Arm Sleeves, Shoe Covers)</li></ul>
+  </div>
+  <div class="branch"><b>🩺 Medical Supplies</b>
+    <ul><li>Medical Equipment (Stethoscopes, Tourniquets)</li><li>Lab Supplies (pH Tests, Microscope Slides)</li><li>Consumables (First Aid, Dressing, Personal)</li><li>Walking Aids</li><li>Hygiene (Sanitiser, Sorbolene)</li></ul>
+  </div>
+  <div class="branch"><b>🩹 Wound Care &amp; Continence</b>
+    <ul><li>Dressings &amp; Combine Dressings</li><li>Bandages (incl. Cohesive)</li><li>Alcohol Swabs &amp; Wipes</li><li>Underpads / Continence Management</li><li>Drainage &amp; Urine Bags</li></ul>
+  </div>
+  <div class="branch"><b>🥤 Food &amp; Site Disposables</b>
+    <ul><li>Disposable Cups &amp; Lids</li><li>Medicine Cups</li></ul>
+  </div>
+</div>
+
+<div class="box remember"><div class="box-label">🟡 Remember This</div>
+<p><b>Gloves are the heart of the business.</b> They appear as a featured category on the homepage, have the most sub-categories (7) and the most individual products of anything Mediflex sells. If you only have time to master one chapter deeply, make it Chapter 3.</p>
+</div>
+
+<h2>How You Should Use This Guide</h2>
+<ul>
+<li>Work through Chapters 1–2 first &mdash; they teach you the vocabulary every later chapter assumes you know.</li>
+<li>Then work through the category chapters (3–6) in order, completing every "Quick Review" quiz as you meet it &mdash; don't skip ahead to the answers.</li>
+<li>Use Chapters 7–8 as your "on the floor" reference once you've learned the products &mdash; they're built for quick lookups during a live customer conversation.</li>
+<li>Finish with the Final Assessment. Aim for 80%+ before taking live customer questions unsupervised.</li>
+</ul>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Chapter 1</div>
+
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">1. In what year was Mediflex Industries established?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">2005</button>
+    <button class="quiz-opt" data-value="B">1994</button>
+    <button class="quiz-opt" data-value="C">2010</button>
+    <button class="quiz-opt" data-value="D">1988</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Mediflex's About Us page states the company was established in 1994 and has been operating for over 30 years."></div>
+  <div class="quiz-feedback"></div>
+</div>
+
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">True / False</span>
+  <p class="quiz-q">2. Mediflex's biggest and most varied product category, by number of sub-categories, is Protective Apparel.</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="True">True</button>
+    <button class="quiz-opt" data-value="False">False</button>
+  </div>
+  <div class="quiz-meta" data-correct="False" data-explain="Gloves is the largest category — it has 7 sub-categories (Vinyl, Polyethylene, Latex, Nitrile, Polychloroprene, Sterile, Gauntlet) versus 4 for Protective Apparel."></div>
+  <div class="quiz-feedback"></div>
+</div>
+
+<div class="quiz-item" data-type="sata">
+  <span class="quiz-tag">Select All That Apply</span>
+  <p class="quiz-q">3. Which of the following are genuine top-level product categories on mediflex.com.au?</p>
+  <div class="quiz-checks">
+    <label><input type="checkbox" value="Gloves"> Gloves</label>
+    <label><input type="checkbox" value="Protective Apparel"> Protective Apparel</label>
+    <label><input type="checkbox" value="Power Tools"> Power Tools</label>
+    <label><input type="checkbox" value="Medical Supplies"> Medical Supplies</label>
+    <label><input type="checkbox" value="Furniture"> Furniture</label>
+  </div>
+  <button class="quiz-btn">Check Answer</button>
+  <div class="quiz-meta" data-correct="Gloves|Protective Apparel|Medical Supplies" data-explain="Mediflex is a medical/PPE consumables supplier — it does not sell power tools or furniture. Its real top-level categories are Gloves, Protective Apparel, and Medical Supplies (plus stand-alone collections like Wound Care and Disposable Cups)."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch2">
+<div class="chapter-kicker">Chapter 2</div>
+<h1 class="page-title">How To Understand Our Products</h1>
+<p class="lede">Mediflex product names look intimidating at first — "Nitraflex Sterile Nitrile Gloves Powder-Free, Blue CTN400" — but every one of them is built from the same set of building blocks. Learn to decode the name and you can decode almost any product on the site.</p>
+
+<h2>Anatomy of a Product Name</h2>
+<div class="box info"><div class="box-label">🔵 Worked Example</div>
+<p style="font-size:1.1rem;font-weight:700;">Mediflex Blue Nitrile Gloves Powder&#8209;Free Exam &#8211; CTN1000</p>
+<dl class="specs">
+<dt>Brand/Range</dt><dd>Mediflex</dd>
+<dt>Colour</dt><dd>Blue</dd>
+<dt>Material</dt><dd>Nitrile</dd>
+<dt>Product type</dt><dd>Gloves</dd>
+<dt>Treatment</dt><dd>Powder-Free</dd>
+<dt>Use grade</dt><dd>Exam(ination) grade</dd>
+<dt>Pack code</dt><dd>CTN1000 = one carton containing 1,000 units (10 boxes × 100)</dd>
+</dl>
+</div>
+
+<h3>Reading Pack Codes</h3>
+<p>Pack codes are your fastest way to work out how many units a customer is actually buying and paying for. Common patterns seen across Mediflex's catalogue:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Code Pattern</th><th>What It Usually Means</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>CTN1000</td><td>Carton of 1,000 pieces (commonly 10 boxes × 100)</td><td>Titan PF Nitrile Gloves — CTN1000</td></tr>
+<tr><td>CTN2000</td><td>Carton of 2,000 pieces (commonly 10 boxes × 200)</td><td>Mediflex SensiMax Latex Gloves — CTN2000</td></tr>
+<tr><td>BOX50 / BOX25</td><td>A single box of 50 or 25 pieces (often used for gauntlet or sterile gloves, sold in pairs)</td><td>Ultralong 400 Nitrile Gauntlet — BOX50</td></tr>
+<tr><td>Pack100</td><td>A single pack/box of 100 pieces</td><td>Mediflex Poly Disposable Aprons — Pack100</td></tr>
+</tbody>
+</table></div>
+<div class="box watch"><div class="box-label">🔴 Watch Out</div>
+<p>Pack sizes are <b>not consistent</b> across products, even within the same category. Nitrasoft and SensiMax are packed 2,000 to a carton while most other nitrile and latex gloves are packed 1,000 to a carton. <b>Always check the individual product page pack size before quoting a per-unit price</b> — never assume from the product name alone.</p>
+</div>
+
+<h2>Key Terms You'll See Constantly</h2>
+<p>These terms show up on almost every glove and apparel page. Full definitions are in the <a href="#glossary">Glossary</a> at the end of this guide — here are the ones to learn right now:</p>
+<div class="card-grid">
+<div class="box info"><div class="box-label">🔵 Powder-Free (PF)</div>No cornstarch donning powder inside the glove. Standard for medical/food use today — powder can trigger allergic reactions and contaminate wounds or food.</div>
+<div class="box info"><div class="box-label">🔵 AQL (Acceptable Quality Level)</div>A statistical measure of pinhole/defect rate in a batch of gloves. Mediflex examination gloves are commonly rated <b>AQL 1.5</b> — the accepted medical-grade standard. Lower AQL = fewer defects = higher quality assurance.</div>
+<div class="box info"><div class="box-label">🔵 Sterile vs Non-Sterile</div>Sterile gloves are individually packaged and processed to be free of viable microorganisms — used for invasive/surgical procedures. Non-sterile ("examination grade") gloves are clean but not sterilised — used for general exams and everyday tasks.</div>
+<div class="box info"><div class="box-label">🔵 Ambidextrous</div>The glove is not shaped specifically for a left or right hand — either hand can wear it. This is standard for almost all examination gloves in this catalogue.</div>
+<div class="box info"><div class="box-label">🔵 Cuff Length</div>How far up the wrist/forearm the glove extends. Standard exam gloves in this range are commonly 245mm; "Long Cuff" and "Gauntlet" styles extend further (280mm and beyond) for extra forearm coverage.</div>
+<div class="box info"><div class="box-label">🔵 TGA Listed</div>The product is listed with Australia's Therapeutic Goods Administration, often as a Class I Medical Device — relevant for customers in regulated healthcare settings.</div>
+</div>
+
+<h2>Reading a Price: Pack Price vs Unit Price</h2>
+<p>A customer rarely cares what a carton costs — they care what <b>one glove, one apron, or one dressing</b> costs, because that's what they'll compare against a competitor. Never quote "best value" from the pack price alone.</p>
+<div class="box tip"><div class="box-label">🟢 Customer Tip — Do the Maths Out Loud</div>
+<p><b>Unit Price = Pack Price ÷ Number of Units in the Pack.</b></p>
+<p>Example: Titan Powder Free Nitrile Examination Gloves, CTN1000, $108.50 → $108.50 ÷ 1,000 = <b>$0.1085 per glove (about 11 cents)</b>.</p>
+</div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Chapter 2</div>
+
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Price Question</span>
+  <p class="quiz-q">1. A carton of gloves is priced at $220.00 for CTN2000 (2,000 gloves). What is the approximate price per glove?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">$2.20 per glove</button>
+    <button class="quiz-opt" data-value="B">$0.22 per glove</button>
+    <button class="quiz-opt" data-value="C">$0.11 per glove</button>
+    <button class="quiz-opt" data-value="D">$1.10 per glove</button>
+  </div>
+  <div class="quiz-meta" data-correct="C" data-explain="$220.00 ÷ 2,000 gloves = $0.11 per glove. Always divide the pack price by the exact pack quantity stated on the product page, not an assumed round number."></div>
+  <div class="quiz-feedback"></div>
+</div>
+
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">True / False</span>
+  <p class="quiz-q">2. "CTN1000" always means the exact same pack size no matter which product it appears on.</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="True">True</button>
+    <button class="quiz-opt" data-value="False">False</button>
+  </div>
+  <div class="quiz-meta" data-correct="False" data-explain="While CTN1000 generally means 1,000 units, always confirm the exact box/carton breakdown on the individual product page — some product titles use CTN-style naming inconsistently with what the description states."></div>
+  <div class="quiz-feedback"></div>
+</div>
+
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">3. What does "AQL 1.5" tell a customer about an examination glove?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">The glove is 1.5mm thick</button>
+    <button class="quiz-opt" data-value="B">It meets the accepted medical-grade quality/defect-rate standard</button>
+    <button class="quiz-opt" data-value="C">It comes in 1.5 sizes</button>
+    <button class="quiz-opt" data-value="D">It costs $1.50 per box</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="AQL (Acceptable Quality Level) is a statistical batch-defect standard. AQL 1.5 is the recognised medical-grade benchmark referenced across Mediflex's examination glove range."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch3">
+<div class="chapter-kicker">Chapter 3</div>
+<h1 class="page-title">Gloves</h1>
+<p class="lede">Gloves are Mediflex's core business. A new employee who can competently discuss material, powder, cuff length, sterility and price-per-glove will be able to handle the majority of customer conversations that come through the door.</p>
+
+<h3>What is this category?</h3>
+<p>Single-use (and some reusable) hand protection worn to create a barrier between the wearer's skin and whatever they're handling — patients, food, chemicals, waste, or tools. The right glove depends on three questions: <b>what material does it need to resist, does it need to be sterile, and does anyone in the room have a latex allergy?</b></p>
+
+<h3>Why does the customer use these products?</h3>
+<ul>
+<li><b>Infection control</b> — clinical examinations, aged care, dental work</li>
+<li><b>Food safety</b> — food prep, catering, hospitality</li>
+<li><b>Chemical/industrial protection</b> — cleaning, automotive, manufacturing</li>
+<li><b>Personal hygiene</b> — beauty, tattoo studios, veterinary work</li>
+</ul>
+
+<h3>Category Map</h3>
+<div class="tree">
+  <div class="t-root">Gloves</div>
+  <ul>
+    <li><b>Nitrile</b> — synthetic rubber, latex-free, most popular general-purpose choice</li>
+    <li><b>Latex</b> — natural rubber, superior stretch/feel, allergy risk</li>
+    <li><b>Vinyl (PVC)</b> — synthetic, lowest cost, lowest chemical resistance</li>
+    <li><b>Polyethylene</b> — thin plastic, ultra-low-cost, food/light-duty only</li>
+    <li><b>Polychloroprene (Neoprene)</b> — synthetic, latex-like feel without the allergy risk</li>
+    <li><b>Sterile</b> — Latex or Nitrile, individually sterilised for invasive procedures</li>
+    <li><b>Gauntlet</b> — any material, extended cuff for forearm coverage</li>
+  </ul>
+</div>
+
+<div class="box remember"><div class="box-label">🟡 Remember This</div>
+<p>Material and sterility are two <b>separate</b> decisions. A glove can be nitrile-or-latex <i>and</i> sterile-or-non-sterile. Don't assume "sterile" is a material.</p>
+</div>
+
+<h2 id="ch3-nitrile">3.1 Nitrile Gloves</h2>
+<h3>What it is / What it does</h3>
+<p>Nitrile is a synthetic rubber. It's Mediflex's largest glove sub-category and the default recommendation for most customers today because it is <b>latex-free</b>, resists punctures better than latex or vinyl, and holds up well against oils, greases and many chemicals.</p>
+<div class="card-grid">
+<div class="box tip"><div class="box-label">🟢 Advantages</div>Latex-free (no natural rubber allergy risk) · strong puncture/chemical resistance · good tactile sensitivity · widely accepted as the modern default glove</div>
+<div class="box watch"><div class="box-label">🔴 Limitations</div>Generally costs more per glove than vinyl or polyethylene · less elastic "give" than latex, which some long-time latex wearers notice</div>
+</div>
+<p><b>Who buys it:</b> Healthcare and aged-care providers, laboratories, food handlers, tattoo/beauty studios, light industrial and automotive workers, and any customer who specifically asks for a "latex-free" glove.</p>
+
+<h4>Nitrile Product Cards</h4>
+<div class="card-grid">
+
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-blue-nitrile-gloves-powder-free-box-closeup_e736e912-aeb3-458c-8d30-37378e32d9c7.webp?v=1755582897" alt="Mediflex Blue Nitrile Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧤</div><div><h4>Mediflex Blue Nitrile Gloves PF Exam</h4><div class="meta">Mediflex &middot; SKU PFNB-XS &middot; mediflex.com.au</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill">Nitrile</span><span class="pill pack">CTN1000 (10×100)</span><span class="pill price">$170.55/ctn ≈ $0.171/glove</span></div>
+    <h5>What Is It?</h5><p>A heavier-weight blue nitrile exam glove built for customers who want maximum protection rather than the lightest touch.</p>
+    <h5>Key Characteristics</h5>
+    <ul><li>Extra-thick nitrile for durability/puncture resistance</li><li>245mm cuff, textured fingertips</li><li>Non-sterile, ambidextrous, sizes XS–XXXL</li><li>Standards: AS/NZS 4011.1:2014, EN 455, ASTM D6319, ISO 11193-1:2008</li></ul>
+    <h5>Best Used For</h5><ul><li>General medical &amp; laboratory use</li><li>Light industrial / trade work</li><li>Customers needing large sizes (up to XXXL)</li></ul>
+    <h5>Things To Know</h5><ul><li>Priced mid-to-upper range for standard nitrile — not the budget option</li></ul>
+    <h5>Closest Substitute</h5><p>Black Wolf PF Black Nitrile — similar mid-tier positioning, different colour, similar price band.</p>
+    <div class="reco">"If you want a dependable, latex-free glove with a bit of extra thickness for general medical or trade use, this is a solid all-rounder."</div>
+  </div>
+</div>
+
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-black-nitrile-gloves-black-storm-powder-free-box.webp?v=1755585967" alt="Black Storm Heavy-Duty Black Nitrile Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#1c1c1c;">🧤</div><div><h4>Black Storm® Heavy-Duty Black Nitrile</h4><div class="meta">Mediflex &middot; SKU STORM &middot; mediflex.com.au</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Black</span><span class="pill">Nitrile</span><span class="pill pack">CTN1000 (10×100)</span><span class="pill price">$210.00/ctn ≈ $0.21/glove</span></div>
+    <h5>What Is It?</h5><p>Mediflex's toughest nitrile glove — built for demanding chemical, industrial and heavy clinical use, not just light examinations.</p>
+    <h5>Key Characteristics</h5>
+    <ul><li>100% nitrile, textured fingertips, beaded 245mm cuff</li><li>Resists oils, greases, solvents and chemicals</li><li>TGA-listed Class I Medical Device, HACCP certified/food-safe, AQL 1.5</li><li>Sizes S–XXL</li></ul>
+    <h5>Best Used For</h5><ul><li>Automotive, mining and chemical-handling work</li><li>Tattoo/piercing studios</li><li>Food handling where black gloves are the house style</li></ul>
+    <h5>Things To Know</h5><ul><li>The most expensive standard nitrile glove in the range — position it as the premium option</li></ul>
+    <h5>Closest Substitute</h5><p><b>Black Wolf</b> — same black colour, "baby brother" formulation, ~26% cheaper per glove.</p>
+    <div class="reco">"If your team is handling chemicals, grease or heavy-duty industrial tasks and needs the toughest glove we sell, Black Storm is the one to reach for."</div>
+  </div>
+</div>
+
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/Mediflex-wolf-black-nitrile-gloves.webp?v=1755586107" alt="Black Wolf Black Nitrile Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#333;">🧤</div><div><h4>Black Wolf® PF Black Nitrile</h4><div class="meta">Mediflex &middot; SKU WOLF &middot; mediflex.com.au</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Black</span><span class="pill">Nitrile</span><span class="pill pack">CTN1000 (10×100)</span><span class="pill price">$155.00/ctn ≈ $0.155/glove</span></div>
+    <h5>What Is It?</h5><p>Described by Mediflex itself as the "baby brother" to Black Storm — a softer, more affordable black nitrile glove for customers who like the black look but don't need heavy-duty toughness.</p>
+    <h5>Key Characteristics</h5>
+    <ul><li>245mm long-cuff design, micro-textured fingertips</li><li>Softer formulation, reduces hand fatigue on long shifts</li><li>TGA-listed Class I Medical Device, AQL 1.5</li><li>Sizes XS–XXL</li></ul>
+    <h5>Best Used For</h5><ul><li>Medical/dental clinics, beauty salons, tattoo studios</li><li>Food handling, aged care, general light industrial work</li></ul>
+    <h5>Things To Know</h5><ul><li>Softer than Black Storm — not the right recommendation for heavy chemical/industrial exposure</li></ul>
+    <h5>Closest Substitute</h5><p><b>Black Storm</b> (upgrade, tougher) or <b>Titan</b> (budget, blue instead of black).</p>
+    <div class="reco">"If you like a black glove but don't need Black Storm's heavy-duty toughness, Black Wolf gives you the same look at a lower price and a softer feel."</div>
+  </div>
+</div>
+
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/titan-powder-free-nitrile-examination-gloves-small.png?v=1750307239" alt="Titan Nitrile Examination Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧤</div><div><h4>Titan PF Nitrile Examination Gloves</h4><div class="meta">Mediflex &middot; SKU TTN-S &middot; mediflex.com.au</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill">Nitrile</span><span class="pill pack">CTN1000 (10×100)</span><span class="pill price">$108.50/ctn ≈ $0.109/glove</span></div>
+    <h5>What Is It?</h5><p>The <b>cheapest nitrile glove</b> in the Mediflex catalogue — an everyday, dependable exam glove for cost-conscious buyers who still want a latex-free option.</p>
+    <h5>Key Characteristics</h5>
+    <ul><li>245mm cuff, textured fingertips, powder-free, latex-free</li><li>TGA-approved, non-sterile, ambidextrous</li><li>Standards: AS/NZ 4011-1997, ASTM D3578, EN 455, ISO 11193</li><li>Sizes S–XL (narrower size range than premium lines)</li></ul>
+    <h5>Best Used For</h5><ul><li>Food handling, cleaning, general light industrial use</li><li>Aged care and child care</li><li>Any budget-conscious customer who still wants nitrile over vinyl</li></ul>
+    <h5>Things To Know</h5><ul><li>Only goes up to X-Large — not suitable for customers needing XXL/XXXL</li></ul>
+    <h5>Closest Substitute</h5><p><b>Black Wolf</b> (upgrade, more sizes, black colour) or <b>Safetouch PF Vinyl</b> (cheaper still, but lower chemical resistance).</p>
+    <div class="reco">"If budget is the main concern but you still want a latex-free, TGA-approved glove, Titan is our best entry point into nitrile."</div>
+  </div>
+</div>
+
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-powder-free-nitrile-gloves-small-blue-box.webp?v=1755587341" alt="Nitrasoft Nitrile Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧤</div><div><h4>Nitrasoft PF Nitrile Gloves</h4><div class="meta">Mediflex &middot; SKU NISFT-XS &middot; mediflex.com.au</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill">Nitrile</span><span class="pill pack needs-verify">2,000/ctn (Needs Verification)</span><span class="pill price">$219.65/ctn</span></div>
+    <h5>What Is It?</h5><p>A softer, lighter-weight nitrile glove positioned for comfort and dexterity over long wear.</p>
+    <h5>Key Characteristics</h5>
+    <ul><li>245mm cuff, textured fingertips, latex-free, powder-free</li><li>Softer, lighter formulation than the standard-weight nitriles above</li><li>Standards: EN 455, ASTM D6319, ISO 11193-1:2008, AQL 1.5</li><li>Sizes XS–XXL</li></ul>
+    <h5>Best Used For</h5><ul><li>General medical, dental, laboratory and pharmaceutical use</li><li>Aged care, child care, food handling — anywhere long comfortable wear matters</li></ul>
+    <h5>Things To Know</h5><p class="needs-verify">⚠ Needs Verification: the product page states a carton of 2,000 gloves, which breaks the CTN1000 naming pattern used by most other Mediflex nitrile gloves. Confirm the exact carton size before quoting a per-glove price to a customer.</p>
+    <h5>Closest Substitute</h5><p><b>Mediflex Blue Nitrile PF Exam</b> — similar blue colour and comfort positioning.</p>
+    <div class="reco">"If a customer's team is wearing gloves for long stretches and complains about hand fatigue, Nitrasoft's softer formulation is worth recommending."</div>
+  </div>
+</div>
+</div>
+
+<h4>Full Nitrile Glove Directory</h4>
+<div class="table-wrap"><table>
+<caption>All nitrile gloves found on mediflex.com.au. Cells marked "n/a" mean the individual product page was not part of this guide's detailed research pass — check the live product page before advising a customer.</caption>
+<thead><tr><th>Product</th><th>Colour</th><th>Sterile?</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr class="best"><td>Titan PF Nitrile Exam Gloves</td><td>Blue</td><td>No</td><td>1,000</td><td>$108.50</td><td class="num">$0.109</td></tr>
+<tr><td>Black Wolf PF Black Nitrile</td><td>Black</td><td>No</td><td>1,000</td><td>$155.00</td><td class="num">$0.155</td></tr>
+<tr><td>Nisense PF Nitrile Gloves</td><td>n/a</td><td>No</td><td>n/a</td><td>$164.90</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Blue Nitrile PF Exam</td><td>Blue</td><td>No</td><td>1,000</td><td>$170.55</td><td class="num">$0.171</td></tr>
+<tr><td>Mediflex Ivory White Nitrile Exam (sale)</td><td>Ivory White</td><td>No</td><td>n/a</td><td>$198.00 (was $214.10)</td><td class="num">n/a</td></tr>
+<tr><td>Black Storm Heavy-Duty Black Nitrile</td><td>Black</td><td>No</td><td>1,000</td><td>$210.00</td><td class="num">$0.210</td></tr>
+<tr><td>Mediflex Titan200 PF Nitrile</td><td>n/a</td><td>No</td><td>n/a</td><td>$214.15</td><td class="num">n/a</td></tr>
+<tr><td>Nisense 300 PF Long Cuff Nitrile</td><td>n/a</td><td>No</td><td>n/a</td><td>From $219.25</td><td class="num">n/a</td></tr>
+<tr><td>Nitrasoft PF Nitrile Gloves</td><td>Blue</td><td>No</td><td class="needs-verify">2,000 (unverified)</td><td>From $219.65</td><td class="num">≈$0.110</td></tr>
+<tr><td>Nitraflex Sterile Nitrile PF Blue (pairs)</td><td>Blue</td><td><b>Yes</b></td><td>200 pairs</td><td>$238.00</td><td class="num">$1.19/pr</td></tr>
+<tr><td>Niclean 4.2 PF Nitrile Gloves</td><td>n/a</td><td>No</td><td>n/a</td><td>$284.00</td><td class="num">n/a</td></tr>
+<tr><td>Nitraflex Sterile Nitrile PF Blue (singles CTN400)</td><td>Blue</td><td><b>Yes</b></td><td>400</td><td>$389.00</td><td class="num">$0.973</td></tr>
+<tr><td>Ni Plus Sterile Purple Nitrile Exam</td><td>Purple</td><td><b>Yes</b></td><td>n/a</td><td>$440.00</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Nitrile Gloves</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">Which nitrile glove is the cheapest per unit in the Mediflex range?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Black Storm</button>
+    <button class="quiz-opt" data-value="B">Titan PF Nitrile Exam Gloves</button>
+    <button class="quiz-opt" data-value="C">Nitraflex Sterile Nitrile</button>
+    <button class="quiz-opt" data-value="D">Mediflex Blue Nitrile PF Exam</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Titan is $108.50 per carton of 1,000 = $0.109/glove, the lowest unit price of any nitrile glove researched on the site."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario Question</span>
+  <p class="quiz-q">A customer needs a rugged, chemical-resistant black glove for automotive workshop use. What should you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Titan PF Nitrile</button>
+    <button class="quiz-opt" data-value="B">Black Storm Heavy-Duty Black Nitrile</button>
+    <button class="quiz-opt" data-value="C">Mediflex SensiMax Latex</button>
+    <button class="quiz-opt" data-value="D">Cleantouch PF Vinyl</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Black Storm is explicitly positioned for automotive, mining, and chemical-handling work with strong abrasion/puncture resistance — vinyl and standard nitrile don't offer the same chemical resistance, and latex isn't suited to grease/oil exposure."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<h2 id="ch3-latex">3.2 Latex Gloves</h2>
+<h3>What it is / What it does</h3>
+<p>Latex gloves are made from natural rubber. They offer the best elasticity and tactile "feel" of any glove material, which is why many long-serving clinicians still prefer them — but natural rubber latex is a known allergen for a portion of the population, so always ask before recommending latex to a new or unknown customer.</p>
+<div class="card-grid">
+<div class="box tip"><div class="box-label">🟢 Advantages</div>Superior elasticity/stretch · excellent tactile sensitivity/"feel" · strong barrier protection</div>
+<div class="box watch"><div class="box-label">🔴 Limitations</div>Latex allergy risk for wearer and patient/customer · powdered versions can aerosolise latex proteins</div>
+</div>
+
+<h4>Latex Product Cards</h4>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/pflmsd.png?v=1763348731" alt="Flextra Latex Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#c99a5b;">🧤</div><div><h4>Flextra PF Latex Gloves</h4><div class="meta">Mediflex &middot; SKU PFLMSD-XS</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Natural</span><span class="pill">Latex</span><span class="pill pack">CTN1000</span><span class="pill price">$110.00 (sale, was $136) ≈ $0.11/glove</span></div>
+    <h5>What Is It?</h5><p>Mediflex's entry-level powder-free latex glove — the budget pick for customers who want latex's feel without a premium price.</p>
+    <h5>Key Characteristics</h5><ul><li>"Low Tack Technology" for easy donning</li><li>Fully textured, 245mm cuff, ambidextrous</li><li>Suitable for double-gloving</li><li>Standards: AS/NZS 4011.1:2014, ASTM D3578, EN 455, ISO 11193-1:2008, AQL 1.5</li></ul>
+    <h5>Best Used For</h5><ul><li>Aged care, general medical, mortuary services</li><li>Light-to-medium industrial work</li></ul>
+    <h5>Things To Know</h5><ul><li>Not suitable for anyone with a latex allergy</li></ul>
+    <h5>Closest Substitute</h5><p><b>SensiMax</b> — similar price-per-glove, larger pack size.</p>
+    <div class="reco">"If the customer has no latex allergy and wants the best feel for the lowest price, Flextra is our value latex pick."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-bioflex-latex-gloves-long-cuff-powder-free-box_7f32d757-7fac-4569-8521-225c59545cbf.webp?v=1785218739" alt="Bioflex Extended Long Cuff Latex Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#c99a5b;">🧤</div><div><h4>Bioflex® PF Extended Long Cuff Latex</h4><div class="meta">Bioflex &middot; SKU HPFLML-XS</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Natural</span><span class="pill">Latex</span><span class="pill pack">CTN1000</span><span class="pill price">$272.00 ≈ $0.272/glove</span></div>
+    <h5>What Is It?</h5><p>A premium extended-cuff latex glove offering 280mm of forearm coverage — well beyond the standard 245mm.</p>
+    <h5>Key Characteristics</h5><ul><li>280mm extended cuff, fully textured fingertips</li><li>Low Tack Technology, reduces hand fatigue</li><li>Standards: AS/NZS 4011.1-2014, ASTM D3578, EN 455, ISO 11193-1:2008, AQL 1.5, TGA listed</li></ul>
+    <h5>Best Used For</h5><ul><li>Procedures requiring extended forearm protection</li><li>Aged care, mortuary work, laboratories</li></ul>
+    <h5>Things To Know</h5><ul><li>The most expensive standard (non-gauntlet) latex glove in the range — position as premium</li></ul>
+    <h5>Closest Substitute</h5><p><b>Supaflex Long Cuff Gauntlet Latex</b> — even longer coverage, sold as a true gauntlet.</p>
+    <div class="reco">"If a customer needs more forearm coverage than a standard glove but doesn't need a full gauntlet, Bioflex's extended cuff is the answer."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/sensimaxbox1.png?v=1753154519" alt="Mediflex SensiMax Latex Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#c99a5b;">🧤</div><div><h4>Mediflex SensiMax PF Latex</h4><div class="meta">Mediflex &middot; SKU SENS-XS</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">White</span><span class="pill">Latex</span><span class="pill pack">CTN2000 (10×200)</span><span class="pill price">$225.00 ≈ $0.113/glove</span></div>
+    <h5>What Is It?</h5><p>A highly elastic latex exam glove made with sustainability in mind — manufactured using 100% renewable energy per the product page.</p>
+    <h5>Key Characteristics</h5><ul><li>245mm cuff, micro-textured fingertips</li><li>Highly elastic to reduce hand fatigue</li><li>Non-sterile, single use</li></ul>
+    <h5>Best Used For</h5><ul><li>Medical/dental exams, pathology labs, aged care</li><li>High-volume users who value cost-per-glove</li></ul>
+    <h5>Things To Know</h5><ul><li>Larger 2,000-glove carton — good for high-turnover sites, less ideal for a low-volume buyer</li></ul>
+    <h5>Closest Substitute</h5><p><b>Flextra</b> — very similar unit price, smaller 1,000-pack.</p>
+    <div class="reco">"For a high-volume clinic that wants the best latex price-per-glove, SensiMax's 2,000 pack is very competitive."</div>
+  </div>
+</div>
+</div>
+
+<h4>Full Latex Glove Directory</h4>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Powder?</th><th>Pack</th><th>Price</th><th>Unit Price</th><th>Notes</th></tr></thead>
+<tbody>
+<tr class="best"><td>Flextra PF Latex</td><td>Powder-Free</td><td>1,000</td><td>$110.00 (sale)</td><td class="num">$0.110</td><td>Budget pick</td></tr>
+<tr><td>SensiMax PF Latex</td><td>Powder-Free</td><td>2,000</td><td>$225.00</td><td class="num">$0.113</td><td>High-volume value</td></tr>
+<tr><td>Protector Plus Lightly Powdered Latex</td><td>Powdered</td><td>1,000</td><td>$124.00</td><td class="num">$0.124</td><td>Powdered — check allergy first</td></tr>
+<tr><td>Exam Gel PF Latex</td><td>Powder-Free</td><td>1,000</td><td>$137.55</td><td class="num">$0.138</td><td>&nbsp;</td></tr>
+<tr><td>Flexi Powdered Latex</td><td>Powdered</td><td>1,000</td><td>$137.00</td><td class="num">$0.137</td><td>Powdered</td></tr>
+<tr><td>Flexi PF Latex Textured</td><td>Powder-Free</td><td>1,000</td><td>$153.45</td><td class="num">$0.153</td><td>&nbsp;</td></tr>
+<tr><td>Supaflex Long Cuff Gauntlet Latex</td><td>n/a</td><td>50 pairs</td><td>$175.00</td><td class="num">$3.50/pr</td><td>Gauntlet, see §3.4</td></tr>
+<tr><td>Bioflex PF Extended Long Cuff Latex</td><td>Powder-Free</td><td>1,000</td><td>$272.00</td><td class="num">$0.272</td><td>Premium, 280mm cuff</td></tr>
+<tr><td>Supaflex 400 PF Latex Gauntlet (all sizes)</td><td>Powder-Free</td><td>50 pairs</td><td>$650.00</td><td class="num">$13.00/pr</td><td>Gauntlet, see §3.4</td></tr>
+</tbody>
+</table></div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Latex Gloves</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">True / False</span>
+  <p class="quiz-q">All latex gloves in the Mediflex range are powder-free.</p>
+  <div class="quiz-options"><button class="quiz-opt" data-value="True">True</button><button class="quiz-opt" data-value="False">False</button></div>
+  <div class="quiz-meta" data-correct="False" data-explain="Protector Plus Lightly Powdered Latex Gloves and Flexi Powdered Latex Examination Gloves are both powdered products still listed in the range — always confirm powder status before recommending."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Customer Question</span>
+  <p class="quiz-q">A customer says: "The last gloves you sold us were fine, but our clinicians want more coverage up the forearm." What's the best recommendation?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Flextra PF Latex</button>
+    <button class="quiz-opt" data-value="B">Bioflex PF Extended Long Cuff Latex</button>
+    <button class="quiz-opt" data-value="C">Protector Plus Lightly Powdered Latex</button>
+    <button class="quiz-opt" data-value="D">Exam Gel PF Latex</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Bioflex's 280mm extended cuff specifically adds forearm coverage beyond the standard 245mm cuff used on the other latex gloves listed."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<h2 id="ch3-vinyl">3.3 Vinyl &amp; Polyethylene Gloves</h2>
+<h3>What it is / What it does</h3>
+<p>Vinyl (PVC) and polyethylene (PE) are Mediflex's lowest-cost glove materials. They're the right recommendation when the task is <b>low-risk, short-duration, and high-frequency-change</b> — think food service, light cleaning, or a customer buying in bulk for occasional-use tasks. Neither material offers the chemical or puncture resistance of nitrile.</p>
+<div class="card-grid">
+<div class="box tip"><div class="box-label">🟢 Advantages</div>Lowest cost per glove in the range · latex-free · fast to put on/take off for frequent changes</div>
+<div class="box watch"><div class="box-label">🔴 Limitations</div>Looser fit, less elasticity · lower puncture/chemical resistance than nitrile or latex · not recommended for tasks with any real chemical or biohazard exposure</div>
+</div>
+
+<h4>Vinyl &amp; Polyethylene Product Cards</h4>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-cleantouch-powder-free-vinyl-gloves-extra-small-red-box.webp?v=1755584168" alt="Cleantouch Vinyl Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#8fb9e8;">🧤</div><div><h4>Cleantouch PF Vinyl (Medical Grade)</h4><div class="meta">Mediflex &middot; SKU PFTGH101</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Clear</span><span class="pill">Vinyl</span><span class="pill pack">CTN1000</span><span class="pill price">$70.00 ≈ $0.070/glove</span></div>
+    <h5>What Is It?</h5><p>A medical-grade, powder-free clear vinyl exam glove — Mediflex's mainstream vinyl recommendation.</p>
+    <h5>Key Characteristics</h5><ul><li>245mm cuff, ambidextrous, latex-free, DOP/DEHP-free</li><li>Standards: AS/NZ 4011.2-2014, ASTM D5250, EN455, ISO 11193-1:2008, AQL 1.5</li></ul>
+    <h5>Best Used For</h5><ul><li>Aged care, childcare, food processing, cleaning/janitorial</li></ul>
+    <h5>Things To Know</h5><ul><li>Lower puncture resistance than nitrile — not for sharps or chemical exposure</li></ul>
+    <h5>Closest Substitute</h5><p><b>Safetouch Vinyl PF Examination (clear)</b> — cheaper, fewer stated certifications on the page.</p>
+    <div class="reco">"For low-risk, frequent glove changes like food prep or general care, Cleantouch is an affordable, medical-grade vinyl option."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/cvg.webp?v=1755583033" alt="Safetouch Vinyl Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#8fb9e8;">🧤</div><div><h4>Safetouch Vinyl PF Examination (Clear)</h4><div class="meta">Mediflex</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Clear</span><span class="pill">Vinyl</span><span class="pill pack">CTN1000</span><span class="pill price">$66.10 ≈ $0.066/glove</span></div>
+    <h5>What Is It?</h5><p>The cheapest glove — of any material — in the Mediflex catalogue.</p>
+    <h5>Key Characteristics</h5><p class="subtle">Detailed specification page was not part of this guide's deep research pass. <span class="needs-verify">Information not available on the provided website</span> beyond name, colour, pack size and price — verify certifications directly with the product page before quoting them to a customer.</p>
+    <h5>Best Used For</h5><ul><li>Ultra-budget, high-frequency-change tasks</li></ul>
+    <h5>Closest Substitute</h5><p><b>Cleantouch PF Vinyl</b> — 6% more expensive per glove, with clearly documented certifications.</p>
+    <div class="reco">"If price is the absolute deciding factor and the task is low-risk, this is our lowest-cost glove — but Cleantouch gives documented medical-grade certification for only a few cents more per glove."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex-blue-polyethylene-gloves-large-500-count-box.webp?v=1752133780" alt="Mediflex Blue Polyethylene Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#8fb9e8;">🧤</div><div><h4>Mediflex Blue Polyethylene Gloves</h4><div class="meta">Mediflex &middot; SKU PEG500BL-L</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill">Polyethylene</span><span class="pill pack needs-verify">Needs Verification</span><span class="pill price">$69.65</span></div>
+    <h5>What Is It?</h5><p>An ultra-lightweight PE glove for food handling, kitchen and light domestic tasks — thinner and looser-fitting than vinyl or nitrile.</p>
+    <h5>Key Characteristics</h5><ul><li>Powder-free, latex-free, BPA-free, textured surface, ambidextrous</li></ul>
+    <h5>Best Used For</h5><ul><li>Food handling, kitchen duties, light industrial/domestic tasks</li></ul>
+    <h5>Things To Know</h5><p class="needs-verify">⚠ Needs Verification: the product title says "500 Pack" while the page description references "10 boxes of 500" (5,000 total). The exact quantity you receive for $69.65 could not be confirmed from the published content — confirm with the live listing before calculating a unit price for a customer.</p>
+    <h5>Closest Substitute</h5><p><b>Safetouch Vinyl PF Examination</b> — sturdier fit, still very low cost.</p>
+    <div class="reco">"For quick, low-risk food handling tasks where gloves are changed constantly, our polyethylene glove is the lightest and among the cheapest options we stock — just confirm the exact pack quantity before quoting a per-glove price."</div>
+  </div>
+</div>
+</div>
+
+<h4>Full Vinyl &amp; Polyethylene Directory</h4>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Material</th><th>Powder?</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr class="best"><td>Safetouch Vinyl PF Examination (clear)</td><td>Vinyl</td><td>PF</td><td>1,000</td><td>$66.10</td><td class="num">$0.066</td></tr>
+<tr><td>Guardian PF Vinyl (Large)</td><td>Vinyl</td><td>PF</td><td>1,000</td><td>$67.45</td><td class="num">$0.067</td></tr>
+<tr><td>Mediflex Blue Polyethylene Gloves</td><td>Polyethylene</td><td>PF</td><td class="needs-verify">Unverified</td><td>$69.65</td><td class="num">n/a</td></tr>
+<tr><td>Cleantouch PF Vinyl (Medical Grade)</td><td>Vinyl</td><td>PF</td><td>1,000</td><td>$70.00</td><td class="num">$0.070</td></tr>
+<tr><td>Safetouch Lightly Powdered Blue Vinyl</td><td>Vinyl</td><td>Powdered</td><td>1,000</td><td>$73.35</td><td class="num">$0.073</td></tr>
+<tr><td>Safetouch Blue PF Vinyl</td><td>Vinyl</td><td>PF</td><td>1,000</td><td>$77.20</td><td class="num">$0.077</td></tr>
+<tr><td>Protector Plus Clear Lightly Powdered Vinyl</td><td>Vinyl</td><td>Powdered</td><td>1,000</td><td>$81.15</td><td class="num">$0.081</td></tr>
+<tr><td>Protector Plus PF Blue Vinyl</td><td>Vinyl</td><td>PF</td><td>1,000</td><td>$86.65</td><td class="num">$0.087</td></tr>
+<tr><td>Polyethylene Gloves (generic)</td><td>Polyethylene</td><td>n/a</td><td>n/a</td><td>$129.95</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Vinyl &amp; Polyethylene</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">Which task is vinyl or polyethylene LEAST suitable for?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Quick food-prep tasks with frequent glove changes</button>
+    <button class="quiz-opt" data-value="B">Handling chemicals, solvents or sharps</button>
+    <button class="quiz-opt" data-value="C">General light cleaning</button>
+    <button class="quiz-opt" data-value="D">Short, low-risk visitor/administrative tasks</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Vinyl and polyethylene have the lowest chemical and puncture resistance of the glove materials Mediflex stocks — nitrile is the correct recommendation for chemical or sharps exposure."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<h2 id="ch3-specialty">3.4 Polychloroprene, Sterile &amp; Gauntlet Gloves</h2>
+
+<h3>Polychloroprene (Neoprene) Gloves</h3>
+<p>Polychloroprene combines latex's stretch and comfort with nitrile's latex-free chemistry — a "best of both" alternative for customers who love how latex feels but can't wear it.</p>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/ediflex-green-neoprene-gloves-evolution-powder-free-box.png?v=1750049957" alt="Evolution Green Polychloroprene Gloves" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#3a8f4a;">🧤</div><div><h4>Evolution Green PF Polychloroprene</h4><div class="meta">Mediflex &middot; SKU EVGN-XS</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Green</span><span class="pill">Polychloroprene</span><span class="pill pack">CTN1000</span><span class="pill price">$182.75 ≈ $0.183/glove</span></div>
+    <h5>What Is It?</h5><p>A latex-free glove engineered to feel like latex — soft and elastic — while offering nitrile-like puncture and chemical resistance.</p>
+    <h5>Key Characteristics</h5><ul><li>Green colour for easy visual identification on-site</li><li>245mm cuff, textured fingertips, latex-free</li><li>Standards: AS/NZS 4011.1:2014, EN 455, ASTM D6319, ISO 11193-1:2008, AQL 1.5</li></ul>
+    <h5>Best Used For</h5><ul><li>Medical, dental, laboratory and pharmaceutical settings where latex "feel" is wanted but latex allergy is a concern</li></ul>
+    <h5>Closest Substitute</h5><p><b>TGT Neoprene Examination Gloves</b> — same material family, unspecified colour, ~70% higher unit price ($0.31 vs $0.183).</p>
+    <div class="reco">"If a customer misses the feel of latex but can't wear it for allergy reasons, Evolution Green is the closest thing we sell to a latex substitute."</div>
+  </div>
+</div>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Colour</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr class="best"><td>Evolution Green PF Polychloroprene</td><td>Green</td><td>1,000</td><td>$182.75</td><td class="num">$0.183</td></tr>
+<tr><td>TGT Neoprene Examination Gloves</td><td>n/a</td><td>1,000</td><td>$310.00</td><td class="num">$0.310</td></tr>
+</tbody>
+</table></div>
+
+<h3>Sterile Gloves</h3>
+<p>Sterile gloves are individually packaged and processed to eliminate viable microorganisms — required for surgical and other invasive procedures. They cost significantly more per unit than non-sterile examination gloves of the same material, because of the extra processing, individual wrapping, and (for pairs) matched left/right packaging.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Material</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr><td>Nitraflex Sterile Nitrile PF Blue (pairs)</td><td>Nitrile</td><td>200 pairs</td><td>$238.00</td><td class="num">$1.19/pr</td></tr>
+<tr><td>Nitraflex Sterile Nitrile PF Blue (singles, CTN400)</td><td>Nitrile</td><td>400</td><td>$389.00</td><td class="num">$0.973/ea</td></tr>
+<tr><td>Supaflex 530 Sterile Latex Gauntlet</td><td>Latex</td><td>25 pairs</td><td>$200.00</td><td class="num">$8.00/pr</td></tr>
+<tr><td>Ultralong 530 Sterile Nitrile Gauntlet</td><td>Nitrile</td><td>25</td><td>From $210.00</td><td class="num">$8.40/ea</td></tr>
+<tr><td>Ni Plus Sterile Purple Nitrile Exam</td><td>Nitrile</td><td>n/a</td><td>$440.00</td><td class="num">n/a</td></tr>
+<tr><td>Supaflex 530 Sterile PF Latex Gauntlet (X-Large)</td><td>Latex</td><td>25 pairs</td><td>$750.00</td><td class="num">$30.00/pr</td></tr>
+</tbody>
+</table></div>
+<div class="box watch"><div class="box-label">🔴 Watch Out</div>
+<p>Never recommend a non-sterile examination glove for a procedure the customer describes as "sterile field" or "invasive" work — always steer them to the Sterile Gloves collection instead, and confirm the required size range, since sterile stock (like most of this range at research time) was frequently sold out.</p>
+</div>
+
+<h3>Gauntlet Gloves (Extended Cuff)</h3>
+<p>Gauntlets extend well past the wrist for jobs where forearm contamination is a real risk — chemical handling, veterinary work, or extended clinical procedures.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Material</th><th>Length</th><th>Sterile?</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr class="best"><td>Ultralong 400 PF Nitrile Gauntlet</td><td>Nitrile</td><td>400mm</td><td>No</td><td>50 pairs</td><td>$75.00</td><td class="num">$1.50/pr</td></tr>
+<tr><td>Supaflex Long Cuff Gauntlet Latex</td><td>Latex</td><td>Long cuff</td><td>No</td><td>50 pairs</td><td>$175.00</td><td class="num">$3.50/pr</td></tr>
+<tr><td>Ultralong 530mm PF Nitrile Gauntlet</td><td>Nitrile</td><td>530mm</td><td>No</td><td>50 pairs</td><td>$185.00</td><td class="num">$3.70/pr</td></tr>
+<tr><td>Supaflex 530 Sterile Latex Gauntlet</td><td>Latex</td><td>530mm</td><td>Yes</td><td>25 pairs</td><td>$200.00</td><td class="num">$8.00/pr</td></tr>
+<tr><td>Ultralong 530 Sterile Nitrile Gauntlet</td><td>Nitrile</td><td>530mm</td><td>Yes</td><td>25</td><td>From $210.00</td><td class="num">$8.40/ea</td></tr>
+<tr><td>Supaflex PF Latex Gauntlet (all sizes)</td><td>Latex</td><td>Long cuff</td><td>No</td><td>50 pairs</td><td>$600.00</td><td class="num">$12.00/pr</td></tr>
+<tr><td>Supaflex 400 PF Latex Gauntlet (all sizes)</td><td>Latex</td><td>400mm</td><td>No</td><td>50 pairs</td><td>$650.00</td><td class="num">$13.00/pr</td></tr>
+<tr><td>Supaflex 530 Sterile PF Latex Gauntlet (X-Large)</td><td>Latex</td><td>530mm</td><td>Yes</td><td>25 pairs</td><td>$750.00</td><td class="num">$30.00/pr</td></tr>
+</tbody>
+</table></div>
+<div class="box tip"><div class="box-label">🟢 Customer Tip</div>
+<p>The single biggest price driver in the gauntlet table above is <b>not length — it's sterility and material</b>. Non-sterile nitrile gauntlets ($1.50–$3.70/pair) are dramatically cheaper than sterile latex gauntlets ($8–$30/pair). Ask the customer whether they truly need sterile before recommending the premium option.</p>
+</div>
+
+<div class="review-block">
+<div class="rb-title">✅ Category Challenge — Gloves (Harder)</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Product Comparison</span>
+  <p class="quiz-q">A vet clinic needs a non-sterile glove with the longest possible cuff for the lowest price. Which product fits best?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Ultralong 400 PF Nitrile Gauntlet ($1.50/pr, 400mm)</button>
+    <button class="quiz-opt" data-value="B">Ultralong 530mm PF Nitrile Gauntlet ($3.70/pr, 530mm)</button>
+    <button class="quiz-opt" data-value="C">Supaflex 400 PF Latex Gauntlet ($13.00/pr, 400mm)</button>
+    <button class="quiz-opt" data-value="D">Supaflex 530 Sterile Latex Gauntlet ($8.00/pr, 530mm, sterile)</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Among non-sterile options, the Ultralong 530mm Nitrile Gauntlet gives the longest cuff (530mm) at a low non-sterile nitrile price point ($3.70/pr) — the 400mm Ultralong is cheaper but shorter, and both Supaflex latex options cost far more per pair."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="sata">
+  <span class="quiz-tag">Select All That Apply</span>
+  <p class="quiz-q">Which of these gloves are correctly described as "powder-free" based on the researched product pages?</p>
+  <div class="quiz-checks">
+    <label><input type="checkbox" value="Titan PF Nitrile"> Titan PF Nitrile Exam Gloves</label>
+    <label><input type="checkbox" value="Flexi Powdered Latex"> Flexi Powdered Latex Examination Gloves</label>
+    <label><input type="checkbox" value="Cleantouch PF Vinyl"> Cleantouch PF Vinyl (Medical Grade)</label>
+    <label><input type="checkbox" value="Protector Plus Clear Lightly Powdered Vinyl"> Protector Plus Clear Lightly Powdered Vinyl</label>
+  </div>
+  <button class="quiz-btn">Check Answer</button>
+  <div class="quiz-meta" data-correct="Titan PF Nitrile|Cleantouch PF Vinyl" data-explain="Flexi Powdered Latex and Protector Plus Clear Lightly Powdered Vinyl are both explicitly powdered products, not powder-free — a common trap when scanning product names quickly."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<h2>Glove Price Comparison Summary</h2>
+<div class="table-wrap"><table>
+<caption>Cheapest vs most expensive standard (non-gauntlet, non-sterile) examination glove per material, by unit price.</caption>
+<thead><tr><th>Material</th><th>Cheapest Option</th><th>Most Expensive Option</th><th>Price Difference</th><th>% Difference</th></tr></thead>
+<tbody>
+<tr><td>Nitrile</td><td>Titan — $0.109/glove</td><td>Nitrasoft — ≈$0.110/glove <span class="subtle">(pack size unverified — see §3.1)</span></td><td>≈$0.001</td><td class="num">≈1%</td></tr>
+<tr><td>Latex</td><td>Flextra — $0.110/glove</td><td>Bioflex — $0.272/glove</td><td>$0.162</td><td class="num">147%</td></tr>
+<tr><td>Vinyl</td><td>Safetouch Clear PF — $0.066/glove</td><td>Protector Plus PF Blue — $0.087/glove</td><td>$0.021</td><td class="num">32%</td></tr>
+<tr><td>Polychloroprene</td><td>Evolution Green — $0.183/glove</td><td>TGT Neoprene — $0.310/glove</td><td>$0.127</td><td class="num">69%</td></tr>
+</tbody>
+</table></div>
+<p class="subtle">Percentage difference calculated as (Most Expensive − Cheapest) ÷ Cheapest × 100, based on pack (carton) prices published on the site at time of research.</p>
+
+<h2>Nearest Substitute Analysis</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Nearest Substitute</th><th>Why Similar</th><th>What's Different</th><th>Price Difference</th><th>When to Recommend Each</th></tr></thead>
+<tbody>
+<tr><td>Black Storm (Black Nitrile)</td><td>Black Wolf (Black Nitrile)</td><td>Same colour, same material, same brand family</td><td>Black Storm is heavier-duty/HACCP-certified; Black Wolf is softer &amp; cheaper</td><td>Black Wolf is $0.055/glove cheaper</td><td>Black Storm for chemical/industrial exposure; Black Wolf for general clinical/beauty/food use</td></tr>
+<tr><td>Titan PF Nitrile</td><td>Black Wolf PF Black Nitrile</td><td>Both nitrile, both examination-grade, similar size range</td><td>Titan is blue and cheaper; Black Wolf is black with a wider size range (up to XXL)</td><td>Black Wolf is $0.046/glove more</td><td>Titan for tightest budget; Black Wolf when black colour or larger sizes are needed</td></tr>
+<tr><td>Flextra PF Latex</td><td>SensiMax PF Latex</td><td>Both powder-free latex, similar unit price</td><td>SensiMax comes in a larger 2,000-pack; sustainability-focused manufacturing claim</td><td>~$0.003/glove more for SensiMax</td><td>Flextra for a smaller order; SensiMax for high-volume, frequent reordering sites</td></tr>
+<tr><td>Cleantouch PF Vinyl</td><td>Safetouch Vinyl PF Examination</td><td>Both clear, powder-free, examination-grade vinyl</td><td>Cleantouch's page documents full certification list; Safetouch's did not in this research pass</td><td>Safetouch is $0.004/glove cheaper</td><td>Safetouch for lowest possible price; Cleantouch when the customer wants documented medical-grade certification</td></tr>
+<tr><td>Evolution Green Polychloroprene</td><td>Nitrasoft PF Nitrile</td><td>Both latex-free, both marketed on softness/comfort</td><td>Evolution Green mimics latex's stretch; Nitrasoft is true nitrile chemistry</td><td>Evolution Green is ≈$0.073/glove more (based on unverified Nitrasoft pack size)</td><td>Evolution Green for latex-like feel without allergy risk; Nitrasoft for standard nitrile comfort</td></tr>
+</tbody>
+</table></div>
+<div class="box watch"><div class="box-label">🔴 Watch Out</div>
+<p>Two gloves are only genuine substitutes if they solve the <b>same customer problem</b>. A $0.07 vinyl glove and a $0.21 heavy-duty nitrile glove are not substitutes for a chemical-handling task — the vinyl glove will fail. Only compare "cheaper vs more expensive" within a use case that both products can actually perform.</p>
+</div>
+
+<h2>Which Glove Should I Recommend?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Customer Requirement</th><th>Recommended Product</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Lowest possible cost, low-risk task</td><td>Safetouch Vinyl PF Examination (Clear)</td><td>Cheapest glove in the entire range at $0.066/glove</td></tr>
+<tr><td>General-purpose, latex-free, everyday use</td><td>Titan PF Nitrile Exam Gloves</td><td>Cheapest nitrile with full TGA approval and recognised standards</td></tr>
+<tr><td>Heavy-duty chemical/industrial exposure</td><td>Black Storm Heavy-Duty Black Nitrile</td><td>Toughest nitrile, chemical/oil/grease resistant, HACCP certified</td></tr>
+<tr><td>Customer loves the feel of latex but can't wear it</td><td>Evolution Green PF Polychloroprene</td><td>Engineered to replicate latex stretch and feel without natural rubber</td></tr>
+<tr><td>Needs latex, no allergy concerns, best value</td><td>Flextra PF Latex</td><td>Cheapest latex glove per unit</td></tr>
+<tr><td>Extra forearm coverage, non-sterile</td><td>Bioflex PF Extended Long Cuff Latex or Ultralong 530mm Nitrile Gauntlet</td><td>280mm/530mm cuffs vs standard 245mm</td></tr>
+<tr><td>Sterile field / invasive procedure</td><td>Nitraflex Sterile Nitrile (pairs) or Supaflex 530 Sterile Latex Gauntlet</td><td>Only individually-sterilised options in the range</td></tr>
+<tr><td>Ultra-light, high-frequency food handling changes</td><td>Mediflex Blue Polyethylene Gloves</td><td>Lightest, fastest on/off; confirm pack size first (see Needs Verification note)</td></tr>
+</tbody>
+</table></div>
+
+<h3>Decision Tree — Choosing a Glove</h3>
+<div class="tree">
+  <div class="t-root">What does the customer need?</div>
+  <ul>
+    <li><b>Sterile field / invasive procedure</b> → Sterile Nitrile or Sterile Latex Gauntlet</li>
+    <li><b>Chemical, grease or heavy industrial exposure</b> → Black Storm Heavy-Duty Nitrile</li>
+    <li><b>Latex allergy, general use</b> → Titan (budget) or Mediflex Blue Nitrile PF (heavier duty)</li>
+    <li><b>Wants latex feel, can't wear latex</b> → Evolution Green Polychloroprene</li>
+    <li><b>No allergy concerns, wants latex feel</b> → Flextra (budget) or Bioflex (extended cuff)</li>
+    <li><b>Absolute lowest cost, low-risk task</b> → Safetouch Vinyl PF or Blue Polyethylene Gloves</li>
+    <li><b>Needs forearm coverage</b> → Gauntlet range (§3.4) — pick by sterility and budget</li>
+  </ul>
+</div>
+
+<h2>Customer Scenarios — Gloves</h2>
+
+<div class="scenario">
+<b>Scenario 1 — The Budget Customer</b>
+<div class="says">"I need an affordable, latex-free glove for everyday use around the clinic. Nothing fancy."</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">Which product would you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Bioflex PF Extended Long Cuff Latex</button>
+    <button class="quiz-opt" data-value="B">Titan PF Nitrile Exam Gloves</button>
+    <button class="quiz-opt" data-value="C">Black Storm Heavy-Duty Black Nitrile</button>
+    <button class="quiz-opt" data-value="D">Supaflex 400 PF Latex Gauntlet</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Titan is the cheapest nitrile (latex-free) glove in the range at $0.109/glove — exactly matching 'affordable, latex-free, everyday use'."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<div class="scenario">
+<b>Scenario 2 — The Premium Customer</b>
+<div class="says">"Cost isn't the issue — I want the best latex glove you sell, with maximum forearm coverage."</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">Which product would you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Flextra PF Latex</button>
+    <button class="quiz-opt" data-value="B">Bioflex PF Extended Long Cuff Latex</button>
+    <button class="quiz-opt" data-value="C">Cleantouch PF Vinyl</button>
+    <button class="quiz-opt" data-value="D">Titan PF Nitrile</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Bioflex is the premium latex option with the longest standard-range cuff (280mm) and is priced highest among non-gauntlet latex gloves — exactly matching 'best latex glove, maximum coverage, cost no issue'."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<div class="scenario">
+<b>Scenario 3 — First-Time Buyer, Comparing Two Products</b>
+<div class="says">"What's actually the difference between Black Storm and Black Wolf? They're both black nitrile and I don't want to overpay."</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">What is the most accurate explanation?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">They are identical — just choose the cheaper one</button>
+    <button class="quiz-opt" data-value="B">Black Storm is heavier-duty and chemical-resistant with HACCP certification; Black Wolf is a softer, cheaper everyday version</button>
+    <button class="quiz-opt" data-value="C">Black Wolf is sterile; Black Storm is not</button>
+    <button class="quiz-opt" data-value="D">Black Storm is vinyl; Black Wolf is nitrile</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="Mediflex's own product copy describes Black Wolf as the 'baby brother' to Black Storm — same black nitrile family, but Black Storm is the heavier-duty, HACCP-certified, more chemical-resistant option at a higher price."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<div class="scenario">
+<b>Scenario 4 — Specific Application</b>
+<div class="says">"Our team handles solvents and engine grease all day. What glove should we be using?"</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">Which product would you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Safetouch Vinyl PF Examination</button>
+    <button class="quiz-opt" data-value="B">Mediflex Blue Polyethylene Gloves</button>
+    <button class="quiz-opt" data-value="C">Black Storm Heavy-Duty Black Nitrile</button>
+    <button class="quiz-opt" data-value="D">Flexi Powdered Latex</button>
+  </div>
+  <div class="quiz-meta" data-correct="C" data-explain="Black Storm's product page explicitly states resistance to oils, greases, solvents and chemicals — vinyl, polyethylene and latex are not recommended for this exposure level."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<div class="scenario">
+<b>Scenario 5 — Asking Why One Product Costs More</b>
+<div class="says">"Why is this sterile glove nearly ten times the price of your standard exam glove?"</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">What's the best explanation to give the customer?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">"There's no real difference, sterile gloves are just marked up"</button>
+    <button class="quiz-opt" data-value="B">"Sterile gloves are individually processed and packaged to eliminate microorganisms for invasive procedures — that extra processing and individual wrapping is what drives the cost per glove up"</button>
+    <button class="quiz-opt" data-value="C">"Sterile gloves are thicker, which is why they cost more"</button>
+    <button class="quiz-opt" data-value="D">"It's a different, rarer material"</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="The price gap between sterile and non-sterile gloves comes from the sterilisation process and individual packaging, not thickness or rarity of material — e.g. Nitraflex Sterile Nitrile pairs run about $1.19/pair versus roughly $0.11–$0.21 for a standard non-sterile nitrile glove."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch4">
+<div class="chapter-kicker">Chapter 4</div>
+<h1 class="page-title">Protective Apparel</h1>
+<p class="lede">Once a customer's hands are covered, the next question is usually "what about the rest of me?" This chapter covers body, head, eye and foot protection.</p>
+
+<h3>Why does the customer use these products?</h3>
+<p>Protective apparel stops splashes, spills, and contamination from reaching skin or clothing (aprons, gowns), protects hair and airways from contamination in both directions (caps, masks), protects eyes from splash/impact (eyewear), and protects feet and forearms in clinical or industrial settings (shoe covers, arm sleeves).</p>
+
+<div class="tree">
+  <div class="t-root">Protective Apparel</div>
+  <ul>
+    <li><b>Aprons</b> — lightweight poly vs heavier LDPE, disposable splash protection</li>
+    <li><b>Gowns</b> — Isolation, Protector (impervious), Thumb Loop</li>
+    <li><b>Headwear</b> — Caps &amp; Beard Covers, Masks, Eye Protection</li>
+    <li><b>Clothing Protection</b> — Arm Sleeves, Shoe Covers</li>
+  </ul>
+</div>
+
+<h2>Gowns</h2>
+<p>Gowns give full torso and arm coverage and come in three styles on this site: <b>Isolation</b> (general barrier protection), <b>Protector</b> (heavier, fully impervious for higher-risk tasks), and <b>Thumb Loop</b> (a lighter co-polymer gown with a thumb loop to keep sleeves in place).</p>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/impervious-disposable-isolation-gown-blue-long-sleeve-front.png?v=1750307468" alt="Impervious Isolation Gown" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🥼</div><div><h4>Mediflex Impervious Disposable Isolation Gown</h4><div class="meta">Mediflex &middot; SKU HIMPISO-HBK/HYK</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue/Yellow</span><span class="pill pack">50/carton</span><span class="pill price">$101.15 ≈ $2.02/gown</span></div>
+    <h5>What Is It?</h5><p>A heat-sealed, waterproof isolation gown for settings needing genuine fluid-barrier protection.</p>
+    <h5>Key Characteristics</h5><ul><li>Heat-sealed waterproof seams</li><li>60cm sleeves with cotton cuffs, 125cm total length</li><li>Velcro neck closure, waist ties</li></ul>
+    <h5>Best Used For</h5><ul><li>Aged care, laboratories, general medical isolation precautions</li></ul>
+    <h5>Closest Substitute</h5><p><b>Thumb Gown</b> — lighter co-polymer alternative at a lower price per unit.</p>
+    <div class="reco">"If your team needs genuine waterproof, heat-sealed isolation protection, this is our full barrier gown."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/thumb-gown-medical-ppe-white-long-sleeve-gloves.jpg?v=1750054325" alt="Mediflex Thumb Gown" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#e0b23a;">🥼</div><div><h4>Mediflex Thumb Gown</h4><div class="meta">Mediflex &middot; SKU THUMBY15-R</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Yellow/Blue</span><span class="pill pack">75/carton (5×15)</span><span class="pill price">From $94.35 ≈ $1.26/gown</span></div>
+    <h5>What Is It?</h5><p>A lighter, impervious co-polymer gown with thumb loops that keep the sleeve cuff securely in place during movement.</p>
+    <h5>Key Characteristics</h5><ul><li>Co-polymer, impervious construction</li><li>Regular (930×1100mm) and X-Large (1190×1280mm) sizes</li><li>Universal dispenser box</li></ul>
+    <h5>Best Used For</h5><ul><li>Everyday barrier protection during patient care and examinations</li></ul>
+    <h5>Closest Substitute</h5><p><b>Impervious Isolation Gown</b> — heavier, waterproof upgrade.</p>
+    <div class="reco">"For everyday barrier protection where you don't need full waterproofing, the Thumb Gown is lighter and less expensive per unit."</div>
+  </div>
+</div>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Style</th><th>Colour</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr class="best"><td>Mediflex Thumb Gown</td><td>Thumb loop, co-polymer</td><td>Yellow/Blue</td><td>75</td><td>From $94.35</td><td class="num">≈$1.26</td></tr>
+<tr><td>Mediflex Impervious Isolation Gown</td><td>Waterproof isolation</td><td>Blue/Yellow</td><td>50</td><td>$101.15</td><td class="num">$2.02</td></tr>
+<tr><td>Mediflex Disposable Isolation Gown</td><td>Standard isolation</td><td>Yellow</td><td>100</td><td>$125.00 (sale, was $169.50)</td><td class="num">$1.25</td></tr>
+<tr><td>Mediflex Protective Aprons ("Protector Gown")</td><td>Heavy impervious</td><td>n/a</td><td>n/a</td><td>$224.70</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+
+<h2>Aprons</h2>
+<p>Aprons trade full-body coverage for speed and low cost — the right pick when only the front torso needs protecting from splash and spill.</p>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/mediflex-plastic-apron-white-disposable-box-100pcs.png?v=1750662640" alt="Mediflex Poly Disposable Apron" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#9aa5b3;">🧑‍🍳</div><div><h4>Mediflex Poly Disposable Apron</h4><div class="meta">Mediflex &middot; SKU PDA1320-BOX</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">White</span><span class="pill pack">100/box</span><span class="pill price">$21.75 ≈ $0.218/apron</span></div>
+    <h5>What Is It?</h5><p>A light, 25-micron plastic apron for basic soiling and splash protection — Mediflex's cheapest apron by a wide margin.</p>
+    <h5>Key Characteristics</h5><ul><li>810mm × 1320mm, 25 micron thickness, TGA registered</li></ul>
+    <h5>Best Used For</h5><ul><li>Food processing/catering, cleaning, beauty/tattoo studios, general hygiene tasks</li></ul>
+    <h5>Things To Know</h5><ul><li>Much lighter-duty than the LDPE aprons below — not for heavier splash/chemical exposure</li></ul>
+    <h5>Closest Substitute</h5><p><b>Disposable White/Blue LDPE Apron</b> — thicker, more durable, higher price per unit.</p>
+    <div class="reco">"For light, everyday splash protection at the lowest cost, this is our go-to apron."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/blue-disposable-apron-plastic-protective-front-view.png?v=1750662476" alt="Disposable Blue LDPE Apron" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧑‍🍳</div><div><h4>Disposable Blue LDPE Apron — 1450mm</h4><div class="meta">Mediflex &middot; SKU INDAPNB</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill pack">1,000/carton</span><span class="pill price">$206.70 ≈ $0.207/apron</span></div>
+    <h5>What Is It?</h5><p>A longer, heavier LDPE (low-density polyethylene) apron for a more durable splash/spill barrier.</p>
+    <h5>Key Characteristics</h5><ul><li>145cm × 85cm, head loop and back ties, individually wrapped, latex-free</li></ul>
+    <h5>Best Used For</h5><ul><li>Medical facilities, clinics, laboratories, food service needing longer coverage</li></ul>
+    <h5>Closest Substitute</h5><p><b>Disposable White LDPE Apron — 1450mm</b> ($191.00) — same size/material, different colour, slightly cheaper.</p>
+    <div class="reco">"If you need a longer, more durable apron than our economy poly option, this LDPE apron gives extra length and strength."</div>
+  </div>
+</div>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Material</th><th>Length</th><th>Price</th><th>Unit Price (approx.)</th></tr></thead>
+<tbody>
+<tr class="best"><td>Mediflex Poly Disposable Apron</td><td>25-micron plastic</td><td>1320mm</td><td>$21.75/100</td><td class="num">$0.218</td></tr>
+<tr><td>Disposable White LDPE Apron</td><td>LDPE</td><td>1250mm</td><td>$175.25</td><td class="num">n/a — pack size not confirmed</td></tr>
+<tr><td>Disposable Blue LDPE Apron</td><td>LDPE</td><td>1250mm</td><td>$175.25</td><td class="num">n/a — pack size not confirmed</td></tr>
+<tr><td>Disposable White LDPE Apron</td><td>LDPE</td><td>1450mm</td><td>$191.00</td><td class="num">n/a — pack size not confirmed</td></tr>
+<tr><td>Disposable Blue LDPE Apron</td><td>LDPE</td><td>1450mm</td><td>$206.70</td><td class="num">$0.207 (1,000/ctn confirmed)</td></tr>
+</tbody>
+</table></div>
+<div class="box watch"><div class="box-label">🔴 Watch Out</div><p>Pack size was only individually confirmed (1,000/carton) for the Blue 1450mm LDPE apron. Confirm carton quantity on the live page before calculating unit price for the 1250mm or White 1450mm variants — treat any unit price you weren't shown on the page itself as <span class="needs-verify">Needs Verification</span>.</p></div>
+
+<h2>Headwear: Caps, Masks &amp; Eye Protection</h2>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/bouffant-caps-f-light-blue-nonwoven-material.png?v=1750661363" alt="Mediflex Bouffant Cap" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧢</div><div><h4>Mediflex Bouffant Cap</h4><div class="meta">Mediflex &middot; SKU CAP14B/CAP14W/CAP14-R</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue/White/Red</span><span class="pill pack">1,000/carton (4×250)</span><span class="pill price">$101.15 ≈ $0.101/cap</span></div>
+    <h5>What Is It?</h5><p>A lightweight disposable hair covering to prevent hair contamination of the work area.</p>
+    <h5>Key Characteristics</h5><ul><li>Non-woven spunbonded polypropylene, 21-inch round, latex-free elastic rim</li></ul>
+    <h5>Best Used For</h5><ul><li>Hospitals, labs, food handling/processing environments</li></ul>
+    <div class="reco">"Any customer needing hair containment for hygiene or contamination control — this cap comes in three colours for department colour-coding."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/34720a9e-15f1-40ae-884b-7710f4840916.jpg?v=1742776537" alt="Surgical Ear Loop Mask" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">😷</div><div><h4>Surgical Ear Loop Mask</h4><div class="meta">Mediflex &middot; SKU PFME</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill pack">1,000/carton (20×50)</span><span class="pill price">$170.75 ≈ $0.171/mask</span></div>
+    <h5>What Is It?</h5><p>A pleated, splash-resistant, anti-fog surgical mask with soft ear loops for extended wear.</p>
+    <h5>Key Characteristics</h5><ul><li>Pleated expandable panel, anti-fog design (helps with glasses/goggles fogging), universal adult size</li></ul>
+    <h5>Best Used For</h5><ul><li>Medical, dental, aged care, laboratory and industrial splash-protection needs</li></ul>
+    <h5>Things To Know</h5><ul><li>A Child-size version exists at the same price — confirm the customer needs adult or child sizing</li></ul>
+    <div class="reco">"For general splash-resistant respiratory/facial protection, this is our standard surgical mask — let me confirm if you need the adult or child size."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/3dcb9b8b-5551-4e13-8040-ef583d316ded.jpg?v=1745898963" alt="Nylon Frame Safety Glasses" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#9aa5b3;">🕶️</div><div><h4>Nylon Frame Safety Glasses</h4><div class="meta">Mediflex &middot; SKU GT0051-BOX</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Clear lens</span><span class="pill pack">10 pairs/box</span><span class="pill price">$42.35 ≈ $4.24/pair</span></div>
+    <h5>What Is It?</h5><p>Reusable eye protection with a lightweight nylon frame — for staff who don't wear prescription glasses.</p>
+    <h5>Best Used For</h5><ul><li>General medical/lab/industrial eye protection across multiple shifts</li></ul>
+    <h5>Closest Substitute</h5><p><b>Clear Lens Over Glasses Safety Glasses</b> — for staff who already wear prescription eyewear.</p>
+    <div class="reco">"For staff without prescription glasses, these reusable nylon-frame glasses are our standard safety eyewear."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/8f6da45e-ac1b-4ea2-9b1f-c135495a397b.jpg?v=1745898988" alt="Over Glasses Safety Glasses" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#9aa5b3;">🕶️</div><div><h4>Clear Lens Over Glasses Safety Glasses</h4><div class="meta">Mediflex &middot; SKU GT0052-BOX</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Clear lens</span><span class="pill pack">10 pairs/box</span><span class="pill price">$32.05 ≈ $3.21/pair</span></div>
+    <h5>What Is It?</h5><p>Reusable safety glasses designed to fit comfortably over prescription eyewear.</p>
+    <h5>Best Used For</h5><ul><li>Staff who wear prescription glasses and need eye protection over the top</li></ul>
+    <h5>Closest Substitute</h5><p><b>Nylon Frame Safety Glasses</b> — standard frame for staff without prescription glasses, costs more per pair.</p>
+    <div class="reco">"If a team member wears prescription glasses, these over-glasses safety glasses protect without replacing their own eyewear — and they're actually cheaper than our standard frame."</div>
+  </div>
+</div>
+</div>
+
+<h2>Clothing Protection: Shoe Covers &amp; Arm Sleeves</h2>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/blue-protective-footwear-covers-elastic-edge-closeup.jpg?v=1750057525" alt="Mediflex CPE Shoe Cover" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">👞</div><div><h4>Mediflex CPE Shoe Cover</h4><div class="meta">Mediflex &middot; SKU SHOE</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Universal</span><span class="pill pack">1,000 pairs (20×50)</span><span class="pill price">$85.40 ≈ $0.085/pair</span></div>
+    <h5>What Is It?</h5><p>A single-use waterproof shoe cover to prevent cross-contamination between the wearer's shoes and the work environment.</p>
+    <h5>Key Characteristics</h5><ul><li>Waterproof CPE (chlorinated polyethylene), elastic top, universal fit</li></ul>
+    <h5>Closest Substitute</h5><p><b>Mediflex Non-Slip Shoe Covers</b> (from $134.85) — adds slip resistance for a higher price; specific specs not confirmed in this research pass.</p>
+    <div class="reco">"For standard hygiene/contamination control on the floor, the CPE shoe cover is our economical option — if slip resistance matters, ask about our Non-Slip Shoe Cover instead."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/Mediflex_PE_Arm_Protector.webp?v=1771554364" alt="Mediflex PE Arm Protectors" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#9aa5b3;">💪</div><div><h4>Mediflex PE Arm Protectors</h4><div class="meta">Mediflex</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Lightweight</span><span class="pill price">$101.15</span></div>
+    <h5>What Is It?</h5><p>A lightweight PE sleeve for forearm protection.</p>
+    <h5>Things To Know</h5><p class="needs-verify">⚠ Pack size, colour, and detailed specifications were not confirmed in this research pass. <span class="needs-verify">Information not available on the provided website</span> beyond name and price — check the live listing before quoting details to a customer.</p>
+    <div class="reco">"I can confirm exact specs on this one before we finalise your order — let me check the current listing."</div>
+  </div>
+</div>
+</div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Protective Apparel</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">Which gown style is designed to keep the sleeve cuff in place during movement?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Isolation Gown</button>
+    <button class="quiz-opt" data-value="B">Thumb Gown</button>
+    <button class="quiz-opt" data-value="C">Protector Gown</button>
+    <button class="quiz-opt" data-value="D">None of the above</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="The Thumb Gown's defining feature is its thumb loop, which secures the sleeve cuff during movement."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Customer Scenario</span>
+  <p class="quiz-q">A staff member who wears prescription glasses needs eye protection. What do you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Nylon Frame Safety Glasses</button>
+    <button class="quiz-opt" data-value="B">Clear Lens Over Glasses Safety Glasses</button>
+    <button class="quiz-opt" data-value="C">Surgical Ear Loop Mask</button>
+    <button class="quiz-opt" data-value="D">Bouffant Cap</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="The Over Glasses Safety Glasses are specifically designed to be worn over prescription eyewear — and at $32.05/box they're also cheaper than the standard Nylon Frame option."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+
+<h2>Which Apparel Item Should I Recommend?</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Customer Requirement</th><th>Recommended Product</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Lowest-cost general splash protection</td><td>Mediflex Poly Disposable Apron</td><td>Cheapest apron at ≈$0.22/unit</td></tr>
+<tr><td>Full waterproof body/arm barrier</td><td>Mediflex Impervious Isolation Gown</td><td>Heat-sealed waterproof construction</td></tr>
+<tr><td>Everyday gown with secure sleeves</td><td>Mediflex Thumb Gown</td><td>Thumb loop keeps sleeve in place, lower unit cost than isolation gown</td></tr>
+<tr><td>Hair containment</td><td>Mediflex Bouffant Cap</td><td>Only dedicated cap product researched, 3 colour options</td></tr>
+<tr><td>General splash-resistant face protection</td><td>Surgical Ear Loop Mask</td><td>Anti-fog, pleated, adult and child sizes</td></tr>
+<tr><td>Eye protection, no prescription glasses</td><td>Nylon Frame Safety Glasses</td><td>Reusable standard frame</td></tr>
+<tr><td>Eye protection, wears prescription glasses</td><td>Clear Lens Over Glasses Safety Glasses</td><td>Designed to fit over existing eyewear, and cheaper</td></tr>
+<tr><td>Floor/shoe contamination control</td><td>Mediflex CPE Shoe Cover</td><td>Waterproof, economical, bulk pack</td></tr>
+</tbody>
+</table></div>
+
+<div class="scenario">
+<b>Scenario — Customer Asking For The Cheapest Option</b>
+<div class="says">"Just give me the cheapest apron you've got — we go through hundreds a week."</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario</span>
+  <p class="quiz-q">Which product?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Disposable Blue LDPE Apron 1450mm</button>
+    <button class="quiz-opt" data-value="B">Mediflex Poly Disposable Apron</button>
+    <button class="quiz-opt" data-value="C">Mediflex Impervious Isolation Gown</button>
+    <button class="quiz-opt" data-value="D">Mediflex Protective Aprons (Protector Gown)</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="At $21.75 for 100 (≈$0.22 each), the Poly Disposable Apron is by far the cheapest apron-style product researched on the site."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch5">
+<div class="chapter-kicker">Chapter 5</div>
+<h1 class="page-title">Medical Equipment &amp; Lab Supplies</h1>
+<p class="lede">A smaller but important category covering diagnostic tools, emergency equipment, and laboratory basics. Research on this category was limited by what the website's collection pages exposed — several listed sub-categories (Lab Equipment, pH Tests) returned no populated products at research time, so this chapter is intentionally leaner than Gloves or Apparel.</p>
+
+<h3>Why does the customer use these products?</h3>
+<p>Diagnostics and vital-sign checks (stethoscopes), emergency bleeding control (tourniquets), and basic laboratory sample handling (microscope slides) support clinical and educational settings.</p>
+
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/Dual_Head_Stethoscope_-_Mediflex_Industries.png?v=1755588635" alt="Dual Head Stethoscope" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#333;">🩺</div><div><h4>Dual Head Stethoscope</h4><div class="meta">Mediflex &middot; SKU STETHBLK-EA</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Black</span><span class="pill pack">1 unit</span><span class="pill price">$19.20/ea</span></div>
+    <h5>What Is It?</h5><p>An entry-level, professional dual-head stethoscope for general clinical use.</p>
+    <h5>Key Characteristics</h5><ul><li>Chrome-plated brass binaural, brass chest piece, soft eartips</li></ul>
+    <h5>Best Used For</h5><ul><li>General medical examination and diagnostics</li></ul>
+    <h5>Things To Know</h5><ul><li>Was listed as sold out at time of research — confirm current stock</li></ul>
+    <div class="reco">"For a reliable, budget-friendly clinical stethoscope, this dual-head model is our standard option."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/mediflex_torniquet_blue.webp?v=1755588566" alt="Tourniquet Blue Quick Release" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🩹</div><div><h4>Tourniquet Blue Quick Release</h4><div class="meta">Mediflex &middot; SKU TOURNB-BOX</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Blue</span><span class="pill pack">50/box</span><span class="pill price">$224.70 ≈ $4.49/ea</span></div>
+    <h5>What Is It?</h5><p>An affordable quick-release tourniquet for emergency and first-aid situations.</p>
+    <h5>Key Characteristics</h5><ul><li>Quick-release mechanism, bulk box of 50</li></ul>
+    <h5>Best Used For</h5><ul><li>Emergency medical response, first-aid kits</li></ul>
+    <h5>Things To Know</h5><ul><li>Detailed material specs not published on the researched page — <span class="needs-verify">Information not available on the provided website</span></li></ul>
+    <div class="reco">"For general emergency and first-aid kit stocking, this is our standard quick-release tourniquet."</div>
+  </div>
+</div>
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/files/ef2d14c2-8ea2-4a05-8d9b-37038a94a924.png?v=1745899461" alt="Single Frosted Microscope Slide" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#9aa5b3;">🔬</div><div><h4>Single Frosted Microscope Slide (Ground Edges)</h4><div class="meta">Mediflex</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Glass</span><span class="pill price">$5.05</span></div>
+    <h5>What Is It?</h5><p>A standard frosted-end microscope slide with ground edges for laboratory sample preparation.</p>
+    <h5>Things To Know</h5><p class="needs-verify">Pack quantity for the $5.05 price was not confirmed — <span class="needs-verify">Information not available on the provided website</span> in this research pass. Confirm whether $5.05 is per slide or per pack before quoting.</p>
+    <div class="reco">"I'll confirm the exact pack size on this one before we finalise pricing for a bulk lab order."</div>
+  </div>
+</div>
+</div>
+
+<div class="box info"><div class="box-label">🔵 Category Note</div>
+<p>The website's own navigation lists <b>Lab Supplies → pH Tests</b> and <b>Medical Equipment → Stethoscopes / Tourniquets</b> as sub-categories, but the pH Tests collection returned no populated products during this research pass. If a customer asks for pH testing products, check the live site or contact Mediflex directly rather than relying on this guide.</p>
+</div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Medical Equipment &amp; Lab</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">What is the unit price of the Tourniquet Blue Quick Release?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">$224.70 each</button>
+    <button class="quiz-opt" data-value="B">$4.49 each</button>
+    <button class="quiz-opt" data-value="C">$22.47 each</button>
+    <button class="quiz-opt" data-value="D">$0.45 each</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="$224.70 ÷ 50 per box = $4.494, approximately $4.49 per tourniquet."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch6">
+<div class="chapter-kicker">Chapter 6</div>
+<h1 class="page-title">Wound Care, Hygiene &amp; Consumables</h1>
+<p class="lede">This chapter covers everything used to treat, protect and manage moisture, wounds and everyday clinical consumables — plus a quick look at Mediflex's food-service disposables.</p>
+
+<div class="tree">
+  <div class="t-root">Wound Care, Hygiene &amp; Consumables</div>
+  <ul>
+    <li><b>Dressings</b> — Combine Dressings, Non-Adherent Pads, Gauze Swabs</li>
+    <li><b>Skin Prep &amp; Disinfection</b> — Alcohol Swabs, Alcohol Wipes</li>
+    <li><b>Continence Management</b> — Underpads (multiple sizes/absorbencies), Urine Bags &amp; Holders</li>
+    <li><b>Food &amp; Site Disposables</b> — Paper Cups, Lids, Medicine Cups</li>
+  </ul>
+</div>
+
+<h2>Dressings &amp; Wound Care</h2>
+<div class="card-grid">
+<div class="pcard">
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/mediflex-70-percent-isopropyl-alcohol-swabs-sterile-skin-pack.jpg?v=1750986488" alt="Flexiwipe Isopropyl Alcohol Swabs" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-media"><img src="https://www.mediflex.com.au/cdn/shop/products/medical-combine-dressing-variety-of-sizes-white-sterile.jpg?v=1750727659" alt="Mediflex Sterile Combine Dressing" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  <div class="pcard-head"><div class="swatch" style="background:#e8e2d8;">🩹</div><div><h4>Mediflex Sterile Combine Dressing</h4><div class="meta">Mediflex &middot; SKU Y0086 family</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">Sterile</span><span class="pill">Latex-Free</span><span class="pill price">From $22.05</span></div>
+    <h5>What Is It?</h5><p>A sterile absorbent combine dressing with a waterproof, water-repellent non-woven outer layer bonded to a highly absorbent cellulose fluff core.</p>
+    <h5>Key Characteristics</h5><ul><li>Individually sterile-wrapped, low-lint, soft white finish</li><li>Manufactured in Australia</li></ul>
+    <h5>Available Variants</h5>
+    <div class="table-wrap"><table><thead><tr><th>SKU</th><th>Size</th><th>Configuration</th></tr></thead><tbody>
+    <tr><td>Y0086</td><td>10×10cm</td><td>10 boxes of 10, single piece</td></tr>
+    <tr><td>Y0086B</td><td>20×20cm</td><td>10 boxes of 10, single piece</td></tr>
+    <tr><td>Y0086C</td><td>20×40cm</td><td>10 boxes of 10, single piece</td></tr>
+    <tr><td>Y099</td><td>10×20cm</td><td>5-piece pouches, 60 pouches/carton</td></tr>
+    </tbody></table></div>
+    <p class="needs-verify">⚠ Needs Verification: all four size variants were captured at the same "From $22.05" starting price during this research pass. It is unusual for a 10×10cm and a 20×40cm dressing to cost the same — confirm the actual price for the specific size the customer needs before quoting.</p>
+    <h5>Best Used For</h5><ul><li>Post-operative wound care, moderate exudate management, compatible with compression bandaging</li></ul>
+    <div class="reco">"For general wound dressing with good absorbency, our Sterile Combine Dressing comes in four sizes — let me confirm today's price for the exact size you need."</div>
+  </div>
+</div>
+</div>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Type</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>Mediflex Sterile Combine Dressing</td><td>Combine dressing, 4 sizes</td><td>From $22.05</td></tr>
+<tr><td>Mediflex Sterile Non-Woven Pads 10×10cm 4-Ply</td><td>Sterile pad, 5-pack</td><td>From $25.65</td></tr>
+<tr><td>Mediflex Sterile Gauze Swabs</td><td>Sterile gauze</td><td>From $69.25</td></tr>
+<tr><td>Sterile Non-Adherent Pad 210gsm</td><td>Non-adherent pad</td><td>From $70.55</td></tr>
+<tr><td>Mediflex Sterile Non-Adherent Pads 135gsm</td><td>Non-adherent pad, lighter weight</td><td>From $70.55</td></tr>
+<tr><td>Mediflex Non-Sterile White Gauze Swabs</td><td>Non-sterile gauze, CTN10000</td><td>From $192.55</td></tr>
+</tbody>
+</table></div>
+<div class="box remember"><div class="box-label">🟡 Remember This</div><p>"Non-adherent" means the dressing is designed not to stick to the wound bed on removal — always mention this feature explicitly to customers treating sensitive or healing wounds, since it's a genuine point of difference from standard gauze.</p></div>
+
+<h2>Skin Prep &amp; Disinfection</h2>
+<div class="pcard" style="max-width:520px;">
+  <div class="pcard-head"><div class="swatch" style="background:#2f6fed;">🧴</div><div><h4>Flexiwipe Isopropyl Alcohol Swabs</h4><div class="meta">Mediflex &middot; SKU WIP100</div></div></div>
+  <div class="pcard-body">
+    <div class="pill-row"><span class="pill">70% IPA</span><span class="pill pack">10,000/carton (100×100)</span><span class="pill price">$211.85 ≈ $0.021/swab</span></div>
+    <h5>What Is It?</h5><p>Individually wrapped, single-use 70% isopropyl alcohol swabs for skin prep before injections and general antiseptic cleaning.</p>
+    <h5>Key Characteristics</h5><ul><li>65mm × 30mm, quick-drying, lint-free, TGA-compliant</li></ul>
+    <h5>Best Used For</h5><ul><li>Pre-injection skin prep, surface sanitisation, aged care, beauty/tattoo studios, labs</li></ul>
+    <h5>Closest Substitute</h5><p><b>Flexiwipe Isopropyl Alcohol Wipes</b> (larger anti-bacterial pads, $89.00) — bigger wipe format for broader surface cleaning rather than pinpoint skin prep.</p>
+    <div class="reco">"For quick, single-use skin prep before an injection, these individually wrapped swabs are the standard — for wiping down larger surfaces, our alcohol wipes are the better fit."</div>
+  </div>
+</div>
+
+<h2>Continence Management: Underpads</h2>
+<p>Underpads vary enormously by size and absorbency — always match the pad to the bed/chair size and the level of incontinence or fluid management the customer describes, not just the price.</p>
+<div class="table-wrap"><table>
+<caption>All underpad variants researched. Sizes differ significantly, so unit price is only comparable between rows of the same size.</caption>
+<thead><tr><th>Product</th><th>Size</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr><td>Mediflex Disposable Underpad, Pulp Filled</td><td>40×60cm</td><td>300</td><td>$80.90</td><td class="num">$0.270</td></tr>
+<tr><td>Mediflex Premium Standard Super Absorbent Underpad</td><td>Standard</td><td>200</td><td>$83.35</td><td class="num">$0.417</td></tr>
+<tr><td>Underpad, Pulp Filled</td><td>43×60cm</td><td>n/a</td><td>$85.40</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Super Absorbent Underpad</td><td>60×90cm</td><td>100</td><td>From $85.65</td><td class="num">$0.857</td></tr>
+<tr><td>Mediflex Disposable Absorbent Underpad</td><td>28×40cm</td><td>n/a</td><td>$87.85</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Tuckable Underpads (Pulp + SAP)</td><td>90×180cm</td><td>n/a</td><td>From $89.50</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Breathable Underpad (Air-Stream Tech)</td><td>60×90cm</td><td>50</td><td>$98.80</td><td class="num">$1.976</td></tr>
+<tr><td>Mediflex Medical Underpad ("Underpad-75")</td><td>75-series</td><td>n/a</td><td>$110.00 (sale, was $127.15)</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Underpad, Pulp Filled + SAP</td><td>100×200cm (large)</td><td>20</td><td>$83.80</td><td class="num">$4.190</td></tr>
+<tr><td>Mediflex Protective Underpads</td><td>60×90cm</td><td>n/a</td><td>From $66.40</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+<div class="box tip"><div class="box-label">🟢 Customer Tip</div>
+<p>The <b>Breathable Underpad (60×90cm)</b> is Mediflex's technology-differentiated option — its "Air-Stream Technology" lets air circulate while staying fully waterproof, specifically to reduce moisture-related skin damage. It costs more per pad than the standard Super Absorbent Underpad of the same size ($1.976 vs $0.857) — recommend it specifically for customers concerned about skin integrity, not as a default.</p>
+</div>
+
+<h2>Urine Drainage</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Sterile?</th><th>Capacity</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr><td>Mediflex Sterile Urine Bag with Anti-Reflux Valve</td><td>Yes</td><td>2500ml</td><td>40</td><td>$179.70</td><td class="num">$4.49</td></tr>
+<tr><td>Mediflex Urine Bag (non-sterile)</td><td>No</td><td>2000ml</td><td>n/a</td><td>$90.00</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Urine Bag Holder</td><td>—</td><td>—</td><td>250</td><td>$102.65</td><td class="num">$0.411</td></tr>
+</tbody>
+</table></div>
+
+<h2>Food &amp; Site Disposables</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr><td>6oz Single Wall Paper Cup, White</td><td>1,000</td><td>$78.00 (sale, was $87.85)</td><td class="num">$0.078</td></tr>
+<tr><td>80mm Disposable Cup Lid</td><td>n/a</td><td>$55.00 (sale, was $61.95)</td><td class="num">n/a</td></tr>
+<tr><td>90mm Disposable Cup Lid</td><td>n/a</td><td>$70.00 (sale, was $77.70)</td><td class="num">n/a</td></tr>
+<tr><td>Double Wall Paper Cup</td><td>n/a</td><td>From $88.00 (sale, was $100.65)</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Clear Graduated Medicine Cups, 30ml</td><td>n/a</td><td>$134.85</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+<div class="box watch"><div class="box-label">🔴 Watch Out</div><p>Lid size must match cup size — the 80mm and 90mm lids are not interchangeable. Always confirm the customer's cup diameter before recommending a lid.</p></div>
+
+<h2>Everyday Clinical Consumables</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Pack</th><th>Price</th><th>Unit Price</th></tr></thead>
+<tbody>
+<tr><td>Mediflex Tongue Depressor Wood Sticks</td><td>5,000</td><td>$116.55</td><td class="num">$0.023</td></tr>
+<tr><td>Disposable Adult Toothbrush, Medium</td><td>n/a</td><td>$21.20 (sale, was $22.00)</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Disposable Razor</td><td>n/a</td><td>$25.00 (sale, was $28.25)</td><td class="num">n/a</td></tr>
+<tr><td>Mediflex Disposable Crimp Cap</td><td>n/a</td><td>$44.95 (sale, was $78.65)</td><td class="num">n/a</td></tr>
+</tbody>
+</table></div>
+
+<div class="review-block">
+<div class="rb-title">✅ Quick Review — Wound Care, Hygiene &amp; Consumables</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Multiple Choice</span>
+  <p class="quiz-q">Which underpad is specifically engineered to let air circulate while staying waterproof, to reduce skin damage?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Mediflex Super Absorbent Underpad</button>
+    <button class="quiz-opt" data-value="B">Mediflex Breathable Underpad</button>
+    <button class="quiz-opt" data-value="C">Mediflex Tuckable Underpad</button>
+    <button class="quiz-opt" data-value="D">Mediflex Protective Underpad</button>
+  </div>
+  <div class="quiz-meta" data-correct="B" data-explain="The Breathable Underpad's page specifically describes 'Air-Stream Technology' allowing air circulation while remaining fully waterproof — a distinct feature versus the standard Super Absorbent pad."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Scenario Question</span>
+  <p class="quiz-q">A customer needs quick, single-use skin prep swabs before giving injections. What do you recommend?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Flexiwipe Isopropyl Alcohol Swabs</button>
+    <button class="quiz-opt" data-value="B">Mediflex Sterile Combine Dressing</button>
+    <button class="quiz-opt" data-value="C">Mediflex Breathable Underpad</button>
+    <button class="quiz-opt" data-value="D">Sterile Non-Adherent Pad</button>
+  </div>
+  <div class="quiz-meta" data-correct="A" data-explain="Flexiwipe Isopropyl Alcohol Swabs are individually wrapped, single-use 70% IPA swabs specifically positioned for pre-injection skin prep."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch7">
+<div class="chapter-kicker">Chapter 7</div>
+<h1 class="page-title">Price Knowledge Hub</h1>
+<p class="lede">A customer-facing conversation about price is really a conversation about <b>value</b>. This chapter pulls together the price comparisons from every chapter so you can answer "what's cheapest / what's best value / why does this cost more" questions quickly.</p>
+
+<div class="box remember"><div class="box-label">🟡 Remember This</div>
+<p>"Best value" is never just "cheapest." It's the product that meets the customer's actual requirement (material, sterility, size, coverage) at the lowest price <b>for that requirement</b>. Recommending the cheapest product for a job it can't safely do is bad advice, not good value.</p>
+</div>
+
+<h2>Cheapest &amp; Most Expensive, By Category</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Cheapest (Unit Price)</th><th>Most Expensive (Unit Price)</th></tr></thead>
+<tbody>
+<tr><td>Gloves — Nitrile</td><td>Titan PF Nitrile — $0.109/glove</td><td>Ni Plus Sterile Purple Nitrile — $440.00 (pack size n/a)</td></tr>
+<tr><td>Gloves — Latex</td><td>Flextra PF Latex — $0.110/glove</td><td>Supaflex 400 PF Latex Gauntlet — $13.00/pair</td></tr>
+<tr><td>Gloves — Vinyl/PE</td><td>Safetouch Vinyl PF (clear) — $0.066/glove</td><td>Polyethylene Gloves (generic) — $129.95 (pack n/a)</td></tr>
+<tr><td>Gloves — Gauntlet</td><td>Ultralong 400 PF Nitrile Gauntlet — $1.50/pair</td><td>Supaflex 530 Sterile PF Latex Gauntlet (XL) — $30.00/pair</td></tr>
+<tr><td>Apparel — Aprons</td><td>Poly Disposable Apron — $0.218/apron</td><td>Disposable Blue LDPE Apron 1450mm — $206.70/ctn</td></tr>
+<tr><td>Apparel — Gowns</td><td>Mediflex Thumb Gown — ≈$1.26/gown</td><td>Mediflex Protective Aprons (Protector Gown) — $224.70</td></tr>
+<tr><td>Apparel — Eye Protection</td><td>Over Glasses Safety Glasses — $3.21/pair</td><td>Nylon Frame Safety Glasses — $4.24/pair</td></tr>
+<tr><td>Wound Care — Underpads (comparable ~60×90cm)</td><td>Super Absorbent Underpad — $0.857/pad</td><td>Breathable Underpad — $1.976/pad</td></tr>
+</tbody>
+</table></div>
+
+<h2>Price Difference Worked Examples</h2>
+<div class="box info"><div class="box-label">🔵 Worked Example 1 — Absolute &amp; Percentage Difference</div>
+<p><b>Black Storm</b> ($210.00/ctn) vs <b>Titan</b> ($108.50/ctn), both CTN1000 nitrile gloves.</p>
+<p>Price Difference = $210.00 − $108.50 = <b>$101.50</b><br>
+Percentage Difference = $101.50 ÷ $108.50 × 100 = <b>≈93.5% more expensive</b></p>
+<p class="subtle">This calculation is based on carton (pack) price, since both products share the same 1,000-unit pack size — when pack sizes differ, always convert to unit price first.</p>
+</div>
+<div class="box info"><div class="box-label">🔵 Worked Example 2 — Comparing Different Pack Sizes</div>
+<p><b>Mediflex Blue Nitrile PF</b>: $170.55 for 1,000 → $0.1706/glove<br>
+<b>Nitrasoft PF Nitrile</b>: $219.65 for (stated) 2,000 → $0.1098/glove</p>
+<p>Even though Nitrasoft's carton price is higher in dollars, its <b>unit price is lower</b> because the carton contains twice as many gloves. Never compare two products' "sticker" price without first converting to a matching unit.</p>
+</div>
+
+<h2>Price Practice</h2>
+<div class="review-block">
+<div class="rb-title">✅ Price Knowledge Check</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Price Question</span>
+  <p class="quiz-q">A box of 50 Tourniquets costs $224.70. A competitor sells single tourniquets at $5.00 each. Which is cheaper per unit, and by how much (approx.)?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">Mediflex is cheaper, by about $0.50 each</button>
+    <button class="quiz-opt" data-value="B">The competitor is cheaper, by about $0.50 each</button>
+    <button class="quiz-opt" data-value="C">They are the same price</button>
+    <button class="quiz-opt" data-value="D">Cannot be determined</button>
+  </div>
+  <div class="quiz-meta" data-correct="A" data-explain="$224.70 ÷ 50 = $4.494 per tourniquet, which is about $0.51 cheaper than the competitor's $5.00 each."></div>
+  <div class="quiz-feedback"></div>
+</div>
+<div class="quiz-item" data-type="mc">
+  <span class="quiz-tag">Percentage Difference</span>
+  <p class="quiz-q">Flextra PF Latex is on sale at $110.00 (was $136.00). What is the approximate percentage discount?</p>
+  <div class="quiz-options">
+    <button class="quiz-opt" data-value="A">About 19%</button>
+    <button class="quiz-opt" data-value="B">About 24%</button>
+    <button class="quiz-opt" data-value="C">About 12%</button>
+    <button class="quiz-opt" data-value="D">About 30%</button>
+  </div>
+  <div class="quiz-meta" data-correct="A" data-explain="($136.00 − $110.00) ÷ $136.00 × 100 = 19.1%, so 'about 19%' is the closest correct answer."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="ch8">
+<div class="chapter-kicker">Chapter 8</div>
+<h1 class="page-title">Which Product Should I Recommend?</h1>
+<p class="lede">This is your on-the-floor cheat chapter. Start with the master decision tree, then use the "If Customer Says X" table to jump straight to an answer.</p>
+
+<h2>Master Decision Tree — Where Do I Start?</h2>
+<div class="tree">
+  <div class="t-root">What is the customer trying to protect?</div>
+  <ul>
+    <li><b>Hands</b> → Go to the Gloves decision tree (Chapter 3) — branch by material, sterility and coverage length</li>
+    <li><b>Body / clothing from splash or contamination</b> → Aprons (light, frequent change) or Gowns (fuller coverage) — Chapter 4</li>
+    <li><b>Hair, face or eyes</b> → Caps, Masks or Safety Glasses (check if they wear prescription glasses) — Chapter 4</li>
+    <li><b>Feet or forearms</b> → Shoe Covers or Arm Protectors — Chapter 4</li>
+    <li><b>A wound</b> → Dressings, Non-Adherent Pads or Gauze Swabs — Chapter 6</li>
+    <li><b>Skin before a procedure</b> → Alcohol Swabs — Chapter 6</li>
+    <li><b>A bed, chair or patient from moisture</b> → Underpads, matched by size and absorbency — Chapter 6</li>
+    <li><b>Emergency bleeding control</b> → Tourniquet — Chapter 5</li>
+  </ul>
+</div>
+
+<h2>If Customer Says X → Recommend Y</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Customer Says…</th><th>Recommend</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>"Cheapest gloves you've got"</td><td>Safetouch Vinyl PF Examination (Clear)</td><td>$0.066/glove — lowest unit price in the whole glove range</td></tr>
+<tr><td>"We need something tougher for chemicals/grease"</td><td>Black Storm Heavy-Duty Black Nitrile</td><td>Documented oil/grease/solvent resistance</td></tr>
+<tr><td>"One of our staff has a latex allergy"</td><td>Any Nitrile, Vinyl or Polyethylene glove (never Latex)</td><td>Latex-free materials only</td></tr>
+<tr><td>"We miss the feel of latex but can't use it"</td><td>Evolution Green PF Polychloroprene</td><td>Engineered to mimic latex stretch, latex-free</td></tr>
+<tr><td>"This needs to be sterile"</td><td>Nitraflex Sterile Nitrile or Supaflex Sterile Latex Gauntlet</td><td>Only individually-sterilised products in range</td></tr>
+<tr><td>"We need more coverage up the arm"</td><td>Bioflex Extended Cuff Latex or the Gauntlet range</td><td>280mm–530mm cuff vs standard 245mm</td></tr>
+<tr><td>"Just need something for splashes, nothing fancy"</td><td>Mediflex Poly Disposable Apron</td><td>Cheapest, lightest apron</td></tr>
+<tr><td>"We need full waterproof body protection"</td><td>Mediflex Impervious Isolation Gown</td><td>Heat-sealed waterproof construction</td></tr>
+<tr><td>"Our staff wear glasses and need eye protection"</td><td>Clear Lens Over Glasses Safety Glasses</td><td>Fits over prescription eyewear, and cheaper too</td></tr>
+<tr><td>"We're prepping skin before injections"</td><td>Flexiwipe Isopropyl Alcohol Swabs</td><td>Individually wrapped, single-use, 70% IPA</td></tr>
+<tr><td>"We need something for heavy incontinence overnight"</td><td>Mediflex Breathable Underpad (or largest Tuckable/100×200cm option for bed size)</td><td>Air-Stream Technology reduces moisture-related skin damage; match size to bed</td></tr>
+<tr><td>"What's your best-selling glove?"</td><td>Point to the homepage-featured range: Blue Nitrile PF, Black Storm, Flextra, Flexi, Black Wolf, Nitrasoft, SensiMax</td><td>These are the products Mediflex itself features as flagship items</td></tr>
+</tbody>
+</table></div>
+
+<h2>Cross-Category Customer Scenarios</h2>
+<div class="scenario">
+<b>Scenario — Multi-Product Order</b>
+<div class="says">"We're setting up a new aged care wing. We need gloves, aprons, and something for moisture management on the beds — keep it reasonable on cost but don't skimp on quality where it matters."</div>
+<div class="quiz-item" data-type="sata">
+  <span class="quiz-tag">Select All That Apply</span>
+  <p class="quiz-q">Which combination best balances cost and quality for this brief?</p>
+  <div class="quiz-checks">
+    <label><input type="checkbox" value="Titan PF Nitrile Gloves"> Titan PF Nitrile Gloves (budget, latex-free)</label>
+    <label><input type="checkbox" value="Mediflex Poly Disposable Apron"> Mediflex Poly Disposable Apron (budget splash protection)</label>
+    <label><input type="checkbox" value="Mediflex Breathable Underpad"> Mediflex Breathable Underpad (skin-protective moisture management)</label>
+    <label><input type="checkbox" value="Supaflex 400 PF Latex Gauntlet"> Supaflex 400 PF Latex Gauntlet (premium long gauntlet, $13/pair)</label>
+    <label><input type="checkbox" value="TGT Neoprene Examination Gloves"> TGT Neoprene Examination Gloves (most expensive neoprene glove)</label>
+  </div>
+  <button class="quiz-btn">Check Answer</button>
+  <div class="quiz-meta" data-correct="Titan PF Nitrile Gloves|Mediflex Poly Disposable Apron|Mediflex Breathable Underpad" data-explain="Titan gives latex-free, budget-friendly, TGA-approved gloves; the Poly Apron covers everyday splash protection cheaply; the Breathable Underpad is the one place worth spending more, since aged-care residents are more vulnerable to moisture-related skin damage. The gauntlet and neoprene options are not needed for this general aged-care setup and would overspend the budget."></div>
+  <div class="quiz-feedback"></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="final">
+<div class="chapter-kicker">Final Assessment</div>
+<h1 class="page-title">Final Assessment — 25 Questions</h1>
+<p class="lede">Answer every question below (each gives instant feedback), then press <b>Submit Final Assessment</b> at the bottom to see your score and tier. This is the same content you've already studied in Chapters 1–8 — nothing new is introduced here.</p>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">1 · Multiple Choice</span><p class="quiz-q">What year was Mediflex Industries established?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">1994</button><button class="quiz-opt" data-value="B">2001</button><button class="quiz-opt" data-value="C">1985</button><button class="quiz-opt" data-value="D">2015</button></div>
+<div class="quiz-meta" data-correct="A" data-explain="Mediflex was established in 1994, per the About Us page."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">2 · Multiple Choice</span><p class="quiz-q">Which is the cheapest nitrile glove in the range, per unit?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Black Storm</button><button class="quiz-opt" data-value="B">Titan PF Nitrile</button><button class="quiz-opt" data-value="C">Nitraflex Sterile</button><button class="quiz-opt" data-value="D">Ni Plus Purple</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="Titan is $108.50/1,000 = $0.109/glove, the cheapest nitrile glove researched."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">3 · True / False</span><p class="quiz-q">All latex gloves sold by Mediflex are powder-free.</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="True">True</button><button class="quiz-opt" data-value="False">False</button></div>
+<div class="quiz-meta" data-correct="False" data-explain="Protector Plus Lightly Powdered Latex and Flexi Powdered Latex are both powdered products still in the range."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="sata"><span class="quiz-tag">4 · Select All That Apply</span><p class="quiz-q">Which of these are genuine glove materials sold by Mediflex?</p>
+<div class="quiz-checks">
+<label><input type="checkbox" value="Nitrile"> Nitrile</label>
+<label><input type="checkbox" value="Latex"> Latex</label>
+<label><input type="checkbox" value="Silicone"> Silicone</label>
+<label><input type="checkbox" value="Vinyl"> Vinyl</label>
+<label><input type="checkbox" value="Polychloroprene"> Polychloroprene</label>
+</div>
+<button class="quiz-btn">Check Answer</button>
+<div class="quiz-meta" data-correct="Nitrile|Latex|Vinyl|Polychloroprene" data-explain="Mediflex sells Nitrile, Latex, Vinyl, Polyethylene and Polychloroprene gloves. Silicone gloves are not part of the researched range."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">5 · Product Identification</span><p class="quiz-q">A customer describes a black nitrile glove Mediflex itself calls the "baby brother" of its toughest black nitrile glove. Which product is this?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Black Storm</button><button class="quiz-opt" data-value="B">Black Wolf</button><button class="quiz-opt" data-value="C">Titan</button><button class="quiz-opt" data-value="D">Nitrasoft</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="Mediflex's own copy describes Black Wolf as the 'baby brother' to Black Storm."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">6 · Price Question</span><p class="quiz-q">A carton of 1,000 gloves costs $155.00. What is the approximate price per glove?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">$1.55</button><button class="quiz-opt" data-value="B">$0.155</button><button class="quiz-opt" data-value="C">$15.50</button><button class="quiz-opt" data-value="D">$0.0155</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="$155.00 ÷ 1,000 = $0.155 per glove."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">7 · Scenario</span><p class="quiz-q">A customer handling engine oil and solvents all day asks for a glove recommendation. What do you suggest?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Safetouch Vinyl PF</button><button class="quiz-opt" data-value="B">Black Storm Heavy-Duty Black Nitrile</button><button class="quiz-opt" data-value="C">Mediflex Blue Polyethylene Gloves</button><button class="quiz-opt" data-value="D">Flexi Powdered Latex</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="Black Storm is explicitly documented as resistant to oils, greases, solvents and chemicals."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">8 · True / False</span><p class="quiz-q">Sterile gloves and non-sterile "examination grade" gloves always use different materials.</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="True">True</button><button class="quiz-opt" data-value="False">False</button></div>
+<div class="quiz-meta" data-correct="False" data-explain="Sterility and material are independent — the same material (e.g. nitrile) can be sold sterile or non-sterile. Sterile just means individually processed/packaged to eliminate microorganisms."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">9 · Substitute Identification</span><p class="quiz-q">What is the closest substitute to Evolution Green PF Polychloroprene Gloves within the researched range?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">TGT Neoprene Examination Gloves</button><button class="quiz-opt" data-value="B">Safetouch Vinyl</button><button class="quiz-opt" data-value="C">Bioflex Latex</button><button class="quiz-opt" data-value="D">Mediflex Blue Polyethylene</button></div>
+<div class="quiz-meta" data-correct="A" data-explain="TGT Neoprene is the other polychloroprene/neoprene glove in the range — same material family as Evolution Green, at a higher price."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">10 · Multiple Choice — Apparel</span><p class="quiz-q">Which gown is designed to be fully waterproof with heat-sealed seams?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Mediflex Thumb Gown</button><button class="quiz-opt" data-value="B">Mediflex Impervious Disposable Isolation Gown</button><button class="quiz-opt" data-value="C">Mediflex Poly Disposable Apron</button><button class="quiz-opt" data-value="D">Bouffant Cap</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="The Impervious Isolation Gown is explicitly described as heat-sealed and waterproof."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">11 · Scenario</span><p class="quiz-q">A staff member wears prescription glasses and needs eye protection. Which product AND why?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">Nylon Frame Safety Glasses — cheaper</button>
+<button class="quiz-opt" data-value="B">Clear Lens Over Glasses Safety Glasses — designed to fit over prescription eyewear, and cheaper too</button>
+<button class="quiz-opt" data-value="C">Surgical Ear Loop Mask — provides eye protection</button>
+<button class="quiz-opt" data-value="D">Bouffant Cap — general PPE</button>
+</div>
+<div class="quiz-meta" data-correct="B" data-explain="Over Glasses Safety Glasses are purpose-built to fit over prescription eyewear, and at $32.05/box they're also cheaper than the standard Nylon Frame glasses ($42.35/box)."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">12 · True / False</span><p class="quiz-q">The 80mm and 90mm disposable cup lids are interchangeable.</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="True">True</button><button class="quiz-opt" data-value="False">False</button></div>
+<div class="quiz-meta" data-correct="False" data-explain="Lid size must match cup diameter — an 80mm lid will not properly fit a cup that needs a 90mm lid."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">13 · Price Question</span><p class="quiz-q">A box of 50 tourniquets costs $224.70. What is the approximate unit price?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">$4.49</button><button class="quiz-opt" data-value="B">$44.94</button><button class="quiz-opt" data-value="C">$2.25</button><button class="quiz-opt" data-value="D">$22.47</button></div>
+<div class="quiz-meta" data-correct="A" data-explain="$224.70 ÷ 50 = $4.494, approximately $4.49 each."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">14 · Multiple Choice — Wound Care</span><p class="quiz-q">What does "non-adherent" mean on a wound dressing?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">It doesn't stick to the wound bed on removal</button>
+<button class="quiz-opt" data-value="B">It isn't sterile</button>
+<button class="quiz-opt" data-value="C">It can't be used with bandages</button>
+<button class="quiz-opt" data-value="D">It has no absorbency</button>
+</div>
+<div class="quiz-meta" data-correct="A" data-explain="Non-adherent dressings are designed not to stick to the healing wound bed, reducing trauma on removal."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">15 · Scenario</span><p class="quiz-q">A customer wants to reduce moisture-related skin damage for a bed-bound resident. What's your top recommendation?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">Mediflex Super Absorbent Underpad (standard)</button>
+<button class="quiz-opt" data-value="B">Mediflex Breathable Underpad (Air-Stream Technology)</button>
+<button class="quiz-opt" data-value="C">Mediflex Poly Disposable Apron</button>
+<button class="quiz-opt" data-value="D">Sterile Combine Dressing</button>
+</div>
+<div class="quiz-meta" data-correct="B" data-explain="The Breathable Underpad is specifically engineered with Air-Stream Technology to let air circulate and reduce moisture-related skin damage, at a higher price point than the standard Super Absorbent pad."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">16 · Product Comparison</span><p class="quiz-q">Between the Super Absorbent Underpad (60×90cm, $0.857/pad) and the Breathable Underpad (60×90cm, $1.976/pad), which statement is most accurate?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">They are identical products at different prices</button>
+<button class="quiz-opt" data-value="B">The Breathable Underpad costs more because of its Air-Stream skin-protective technology, not because it's a different size</button>
+<button class="quiz-opt" data-value="C">The Super Absorbent pad is larger, explaining the price gap</button>
+<button class="quiz-opt" data-value="D">Price differences between underpads are random</button>
+</div>
+<div class="quiz-meta" data-correct="B" data-explain="Both are the same 60×90cm size — the price difference reflects the added Air-Stream Technology feature on the Breathable Underpad, not a size difference."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">17 · Percentage Difference</span><p class="quiz-q">Black Storm ($210.00/ctn) vs Titan ($108.50/ctn), same 1,000-glove pack size. What is the approximate percentage price difference?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">About 50%</button><button class="quiz-opt" data-value="B">About 94%</button><button class="quiz-opt" data-value="C">About 25%</button><button class="quiz-opt" data-value="D">About 150%</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="($210.00 − $108.50) ÷ $108.50 × 100 ≈ 93.5%, closest to 'about 94%'."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="sata"><span class="quiz-tag">18 · Select All That Apply</span><p class="quiz-q">Which of these products are correctly sterile (individually processed to eliminate microorganisms)?</p>
+<div class="quiz-checks">
+<label><input type="checkbox" value="Nitraflex Sterile Nitrile"> Nitraflex Sterile Nitrile Gloves</label>
+<label><input type="checkbox" value="Titan PF Nitrile"> Titan PF Nitrile Exam Gloves</label>
+<label><input type="checkbox" value="Supaflex 530 Sterile Latex Gauntlet"> Supaflex 530 Sterile Latex Gauntlet</label>
+<label><input type="checkbox" value="Mediflex Sterile Combine Dressing"> Mediflex Sterile Combine Dressing</label>
+<label><input type="checkbox" value="Flextra PF Latex"> Flextra PF Latex Gloves</label>
+</div>
+<button class="quiz-btn">Check Answer</button>
+<div class="quiz-meta" data-correct="Nitraflex Sterile Nitrile|Supaflex 530 Sterile Latex Gauntlet|Mediflex Sterile Combine Dressing" data-explain="Titan and Flextra are both non-sterile examination-grade products — 'sterile' is only correct for products explicitly named/described as sterile."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">19 · True / False</span><p class="quiz-q">Every product mentioned in this guide was confirmed to be in stock at the time of research.</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="True">True</button><button class="quiz-opt" data-value="False">False</button></div>
+<div class="quiz-meta" data-correct="False" data-explain="A large share of the catalogue — including many featured gloves, gowns and aprons — was showing as Sold Out at research time. Always check live stock before promising a product to a customer."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">20 · Terminology</span><p class="quiz-q">What does "AQL 1.5" indicate about an examination glove?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Its thickness in millimetres</button><button class="quiz-opt" data-value="B">The accepted medical-grade batch quality/defect-rate standard</button><button class="quiz-opt" data-value="C">Its price tier</button><button class="quiz-opt" data-value="D">The number of certifications it holds</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="AQL (Acceptable Quality Level) is a statistical defect-rate standard; 1.5 is the recognised medical-grade benchmark used across this glove range."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">21 · Terminology</span><p class="quiz-q">A customer asks why "ambidextrous" matters for gloves. What's the correct answer?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">It means the glove is only for right hands</button>
+<button class="quiz-opt" data-value="B">It means either hand can wear the glove — no left/right shaping</button>
+<button class="quiz-opt" data-value="C">It means the glove is sterile</button>
+<button class="quiz-opt" data-value="D">It refers to the glove's colour</button>
+</div>
+<div class="quiz-meta" data-correct="B" data-explain="Ambidextrous means the glove has no left/right-specific shaping — standard for nearly all examination gloves in this range."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">22 · Cross-Category Scenario</span><p class="quiz-q">A new aged-care wing needs budget-friendly gloves, basic splash aprons, and moisture management that protects fragile skin. Which set best matches?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">Titan PF Nitrile + Poly Disposable Apron + Breathable Underpad</button>
+<button class="quiz-opt" data-value="B">Black Storm + LDPE Apron 1450mm + Standard Super Absorbent Underpad</button>
+<button class="quiz-opt" data-value="C">Supaflex 400 PF Latex Gauntlet + Impervious Isolation Gown + Sterile Combine Dressing</button>
+<button class="quiz-opt" data-value="D">Bioflex Extended Cuff Latex + Protector Gown + Urine Bag</button>
+</div>
+<div class="quiz-meta" data-correct="A" data-explain="This combination is budget-conscious on gloves and aprons while prioritising the Breathable Underpad's skin-protective technology where it matters most for fragile aged-care skin."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">23 · Substitute Identification</span><p class="quiz-q">What is the closest substitute to the Nylon Frame Safety Glasses?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">Surgical Ear Loop Mask</button><button class="quiz-opt" data-value="B">Clear Lens Over Glasses Safety Glasses</button><button class="quiz-opt" data-value="C">Bouffant Cap</button><button class="quiz-opt" data-value="D">Mediflex CPE Shoe Cover</button></div>
+<div class="quiz-meta" data-correct="B" data-explain="Both are reusable clear-lens safety eyewear — the difference is that the Over Glasses version is designed to fit over prescription glasses."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">24 · Price Question</span><p class="quiz-q">A carton of 10,000 alcohol swabs costs $211.85. What is the approximate price per swab?</p>
+<div class="quiz-options"><button class="quiz-opt" data-value="A">$0.021</button><button class="quiz-opt" data-value="B">$0.21</button><button class="quiz-opt" data-value="C">$2.10</button><button class="quiz-opt" data-value="D">$0.0021</button></div>
+<div class="quiz-meta" data-correct="A" data-explain="$211.85 ÷ 10,000 = $0.0212, approximately $0.021 per swab."></div><div class="quiz-feedback"></div></div>
+
+<div class="quiz-item" data-type="mc"><span class="quiz-tag">25 · Scenario</span><p class="quiz-q">A customer asks why a sterile glove pair costs so much more than a standard exam glove. What's the best explanation?</p>
+<div class="quiz-options">
+<button class="quiz-opt" data-value="A">Sterile gloves are just marked up for profit</button>
+<button class="quiz-opt" data-value="B">The extra cost reflects the sterilisation process and individual packaging required for invasive-procedure use</button>
+<button class="quiz-opt" data-value="C">Sterile gloves are made of a completely different, rarer material</button>
+<button class="quiz-opt" data-value="D">There is no real price difference</button>
+</div>
+<div class="quiz-meta" data-correct="B" data-explain="The premium for sterile gloves comes from the sterilisation and individual-packaging process, not a different raw material or arbitrary markup."></div><div class="quiz-feedback"></div></div>
+
+<div style="text-align:center; margin-top:30px;">
+<button class="quiz-btn" id="submitAssessment" style="font-size:1rem; padding:12px 30px;">Submit Final Assessment</button>
+<div id="scoreBar"><div id="scoreFill"></div></div>
+<div id="scoreResult"></div>
+</div>
+
+<h3 style="margin-top:44px;">Scoring Guide</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Score</th><th>Tier</th></tr></thead>
+<tbody>
+<tr><td>90–100%</td><td>🏆 Product Expert</td></tr>
+<tr><td>80–89%</td><td>✅ Ready for Customer Interaction</td></tr>
+<tr><td>70–79%</td><td>🟡 Good — Review Weak Areas</td></tr>
+<tr><td>Below 70%</td><td>🔴 Repeat Product Training</td></tr>
+</tbody>
+</table></div>
+<p class="subtle">Each question above already reveals its own correct answer and explanation the moment you click — that <em>is</em> this assessment's answer key, shown in context so you learn from every question, right or wrong.</p>
+</section>
+<section class="chapter" id="cheatsheet">
+<div class="chapter-kicker">Quick Reference</div>
+<h1 class="page-title">Product Cheat Sheet</h1>
+<p class="lede">Keep this page open during your first few weeks on the floor.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Product</th><th>Type</th><th>Best For</th><th>Main Feature</th><th>Price</th><th>Substitute</th></tr></thead>
+<tbody>
+<tr><td>Titan PF Nitrile</td><td>Nitrile glove</td><td>Budget general-purpose</td><td>Cheapest nitrile</td><td>$108.50/1000</td><td>Black Wolf</td></tr>
+<tr><td>Black Wolf PF Black Nitrile</td><td>Nitrile glove</td><td>Everyday clinical/beauty</td><td>Softer, black colour</td><td>$155.00/1000</td><td>Black Storm / Titan</td></tr>
+<tr><td>Black Storm Heavy-Duty Black Nitrile</td><td>Nitrile glove</td><td>Chemical/industrial</td><td>Oil, grease &amp; solvent resistant, HACCP</td><td>$210.00/1000</td><td>Black Wolf</td></tr>
+<tr><td>Mediflex Blue Nitrile PF Exam</td><td>Nitrile glove</td><td>Max protection, general medical</td><td>Extra-thick</td><td>$170.55/1000</td><td>Black Wolf</td></tr>
+<tr><td>Nitrasoft PF Nitrile</td><td>Nitrile glove</td><td>Long-wear comfort</td><td>Softer/lighter formulation</td><td>$219.65/ctn <span class="needs-verify">(pack unverified)</span></td><td>Mediflex Blue Nitrile</td></tr>
+<tr><td>Nitraflex Sterile Nitrile</td><td>Sterile nitrile glove</td><td>Invasive/sterile procedures</td><td>Individually sterilised</td><td>$238.00/200pr</td><td>Supaflex Sterile Latex Gauntlet</td></tr>
+<tr><td>Flextra PF Latex</td><td>Latex glove</td><td>Budget latex, no allergy</td><td>Low Tack Technology</td><td>$110.00/1000 (sale)</td><td>SensiMax</td></tr>
+<tr><td>SensiMax PF Latex</td><td>Latex glove</td><td>High-volume value</td><td>2,000-pack, sustainable mfg claim</td><td>$225.00/2000</td><td>Flextra</td></tr>
+<tr><td>Bioflex PF Extended Long Cuff Latex</td><td>Latex glove</td><td>Extra forearm coverage</td><td>280mm cuff</td><td>$272.00/1000</td><td>Gauntlet range</td></tr>
+<tr><td>Cleantouch PF Vinyl</td><td>Vinyl glove</td><td>Low-risk, documented certs</td><td>Medical-grade, DOP/DEHP-free</td><td>$70.00/1000</td><td>Safetouch Vinyl</td></tr>
+<tr><td>Safetouch Vinyl PF (Clear)</td><td>Vinyl glove</td><td>Absolute lowest cost</td><td>Cheapest glove in range</td><td>$66.10/1000</td><td>Cleantouch</td></tr>
+<tr><td>Mediflex Blue Polyethylene Gloves</td><td>PE glove</td><td>Fast food-handling changes</td><td>Ultra-lightweight</td><td>$69.65 <span class="needs-verify">(pack unverified)</span></td><td>Safetouch Vinyl</td></tr>
+<tr><td>Evolution Green PF Polychloroprene</td><td>Neoprene glove</td><td>Latex feel, no allergy risk</td><td>Latex-like stretch, latex-free</td><td>$182.75/1000</td><td>TGT Neoprene</td></tr>
+<tr><td>Ultralong 400 PF Nitrile Gauntlet</td><td>Gauntlet</td><td>Budget forearm coverage</td><td>400mm cuff, non-sterile</td><td>$75.00/50pr</td><td>Ultralong 530mm</td></tr>
+<tr><td>Mediflex Impervious Isolation Gown</td><td>Gown</td><td>Full waterproof barrier</td><td>Heat-sealed, waterproof</td><td>$101.15/50</td><td>Thumb Gown</td></tr>
+<tr><td>Mediflex Thumb Gown</td><td>Gown</td><td>Everyday barrier, secure sleeves</td><td>Thumb loop</td><td>From $94.35/75</td><td>Isolation Gown</td></tr>
+<tr><td>Mediflex Poly Disposable Apron</td><td>Apron</td><td>Cheapest splash protection</td><td>25-micron, TGA registered</td><td>$21.75/100</td><td>LDPE Aprons</td></tr>
+<tr><td>Disposable Blue LDPE Apron 1450mm</td><td>Apron</td><td>Heavier, longer coverage</td><td>145cm length, head loop+ties</td><td>$206.70/1000</td><td>Poly Apron</td></tr>
+<tr><td>Mediflex Bouffant Cap</td><td>Headwear</td><td>Hair containment</td><td>3 colours, latex-free elastic</td><td>$101.15/1000</td><td>—</td></tr>
+<tr><td>Surgical Ear Loop Mask</td><td>Headwear</td><td>Splash-resistant face protection</td><td>Anti-fog, pleated, adult/child</td><td>$170.75/1000</td><td>—</td></tr>
+<tr><td>Nylon Frame Safety Glasses</td><td>Eyewear</td><td>Reusable eye protection</td><td>Lightweight nylon</td><td>$42.35/10pr</td><td>Over Glasses Safety Glasses</td></tr>
+<tr><td>Clear Lens Over Glasses Safety Glasses</td><td>Eyewear</td><td>Staff who wear prescription glasses</td><td>Fits over existing eyewear</td><td>$32.05/10pr</td><td>Nylon Frame</td></tr>
+<tr><td>Mediflex CPE Shoe Cover</td><td>Footwear PPE</td><td>Floor contamination control</td><td>Waterproof CPE, elastic top</td><td>$85.40/1000pr</td><td>Non-Slip Shoe Covers</td></tr>
+<tr><td>Mediflex Sterile Combine Dressing</td><td>Dressing</td><td>Post-op wound care</td><td>4 sizes, sterile, absorbent core</td><td>From $22.05</td><td>Non-Adherent Pads</td></tr>
+<tr><td>Flexiwipe Isopropyl Alcohol Swabs</td><td>Skin prep</td><td>Pre-injection skin prep</td><td>70% IPA, individually wrapped</td><td>$211.85/10000</td><td>Alcohol Wipes</td></tr>
+<tr><td>Mediflex Breathable Underpad</td><td>Underpad</td><td>Skin-protective moisture mgmt</td><td>Air-Stream Technology, 4L capacity</td><td>$98.80/50</td><td>Super Absorbent Underpad</td></tr>
+<tr><td>Tourniquet Blue Quick Release</td><td>Emergency equipment</td><td>First aid / emergency</td><td>Quick-release mechanism</td><td>$224.70/50</td><td>—</td></tr>
+<tr><td>Dual Head Stethoscope</td><td>Diagnostic equipment</td><td>General clinical exams</td><td>Chrome binaural, brass chest piece</td><td>$19.20/ea</td><td>—</td></tr>
+</tbody>
+</table></div>
+
+<h2>Top Products Employees Should Know First</h2>
+<p>Ranked by homepage prominence, range breadth (number of variants), and how often they're likely to come up in a general customer conversation:</p>
+<ol>
+<li><b>Mediflex Blue Nitrile Gloves PF</b> — homepage-featured flagship glove</li>
+<li><b>Black Storm Heavy-Duty Black Nitrile</b> — homepage-featured, premium/industrial positioning</li>
+<li><b>Flextra PF Latex</b> — homepage-featured, budget latex benchmark</li>
+<li><b>Black Wolf PF Black Nitrile</b> — homepage-featured, most naturally compared against Black Storm</li>
+<li><b>Nitrasoft PF Nitrile</b> — homepage-featured, comfort story</li>
+<li><b>Mediflex SensiMax PF Latex</b> — homepage-featured, high-volume value</li>
+<li><b>Titan PF Nitrile</b> — cheapest nitrile, essential budget answer</li>
+<li><b>Mediflex Sterile Combine Dressing</b> — homepage-featured, wound care anchor product</li>
+<li><b>Mediflex Impervious Isolation Gown</b> and <b>Thumb Gown</b> — the two gowns customers most often compare</li>
+<li><b>Mediflex Breathable Underpad</b> — the clearest "premium vs standard" story in continence care</li>
+</ol>
+<div class="box info"><div class="box-label">🔵 Source Note</div><p>Ranking is Mediflex's own homepage featured-product selection cross-referenced with category breadth — not sales-volume data, which the website does not publish.</p></div>
+</section>
+<section class="chapter" id="glossary">
+<div class="chapter-kicker">Reference</div>
+<h1 class="page-title">Glossary</h1>
+<dl class="glossary">
+<dt>Ambidextrous</dt><dd>The glove has no left/right-specific shape — either hand can wear it. <span class="why">Why it matters: customers don't need to buy or sort "left" and "right" gloves.</span></dd>
+<dt>AQL (Acceptable Quality Level)</dt><dd>A statistical measure of defect rate (e.g. pinholes) in a batch of gloves. <span class="why">Why it matters: AQL 1.5 is the recognised medical-grade benchmark — lower numbers mean stricter quality control.</span></dd>
+<dt>BPA-Free</dt><dd>Free of Bisphenol A, a chemical sometimes used in plastics manufacturing. <span class="why">Why it matters: relevant for food-handling customers concerned about chemical safety.</span></dd>
+<dt>Class I Medical Device (TGA)</dt><dd>The lowest-risk category of medical device registered with Australia's Therapeutic Goods Administration. <span class="why">Why it matters: confirms the product is legally supplied as a medical device in Australia.</span></dd>
+<dt>Cuff Length</dt><dd>How far a glove extends up the wrist/forearm. Standard exam gloves in this range are ~245mm; "Long Cuff" and "Gauntlet" styles extend further. <span class="why">Why it matters: determines how much forearm protection the customer actually gets.</span></dd>
+<dt>DOP / DEHP-Free</dt><dd>Free of certain plasticiser chemicals sometimes used in vinyl products. <span class="why">Why it matters: a safety/quality marker some regulated customers specifically ask for.</span></dd>
+<dt>Examination Grade / Non-Sterile</dt><dd>Clean but not sterilised — suitable for general exams and everyday tasks, not invasive procedures. <span class="why">Why it matters: cheaper than sterile, correct choice for the vast majority of everyday tasks.</span></dd>
+<dt>Gauntlet</dt><dd>A glove style with a substantially extended cuff (400mm–530mm+) for forearm coverage. <span class="why">Why it matters: needed when contamination risk extends past the wrist.</span></dd>
+<dt>HACCP</dt><dd>Hazard Analysis and Critical Control Points — a food safety certification standard. <span class="why">Why it matters: relevant when a customer needs gloves for food handling/processing.</span></dd>
+<dt>LDPE (Low-Density Polyethylene)</dt><dd>A flexible plastic used in Mediflex's heavier-duty aprons. <span class="why">Why it matters: more durable than the lighter 25-micron poly apron material.</span></dd>
+<dt>Low Tack Technology</dt><dd>A latex glove treatment mentioned on Flextra and Bioflex product pages that makes the glove easier to don with a gentler touch. <span class="why">Why it matters: improves comfort and speed of donning for high-frequency glove changes.</span></dd>
+<dt>Nitrile</dt><dd>A synthetic rubber glove material — latex-free, strong puncture/chemical resistance. <span class="why">Why it matters: the modern default glove recommendation for most customers.</span></dd>
+<dt>Non-Adherent (Dressing)</dt><dd>Designed not to stick to a healing wound bed on removal. <span class="why">Why it matters: reduces pain/trauma when changing a dressing.</span></dd>
+<dt>Pack Code (CTN1000, BOX50, etc.)</dt><dd>Shorthand for how many units are in a carton or box. <span class="why">Why it matters: essential for calculating true unit price — always confirm on the individual product page.</span></dd>
+<dt>Polychloroprene (Neoprene)</dt><dd>A synthetic rubber that mimics latex's stretch and feel without natural rubber proteins. <span class="why">Why it matters: an alternative for customers who like latex's feel but have/fear a latex allergy.</span></dd>
+<dt>Powder-Free (PF)</dt><dd>No cornstarch donning powder inside the glove. <span class="why">Why it matters: reduces allergy risk and contamination — the modern standard for medical/food gloves.</span></dd>
+<dt>SAP (Super Absorbent Polymer)</dt><dd>A material blended into underpads/continence products to increase fluid absorption capacity. <span class="why">Why it matters: higher SAP content generally means better fluid management for continence care.</span></dd>
+<dt>Sterile</dt><dd>Individually processed and packaged to be free of viable microorganisms. <span class="why">Why it matters: required for invasive/surgical procedures — and the reason sterile products cost significantly more per unit.</span></dd>
+<dt>TGA Listed</dt><dd>Registered with Australia's Therapeutic Goods Administration. <span class="why">Why it matters: confirms regulatory compliance for healthcare use in Australia.</span></dd>
+<dt>Unit Price</dt><dd>The price of a single item, calculated as Pack Price ÷ Number of Units in the Pack. <span class="why">Why it matters: the only fair way to compare two products with different pack sizes.</span></dd>
+<dt>Vinyl (PVC)</dt><dd>A synthetic plastic glove material — Mediflex's lowest-cost glove option, with lower chemical/puncture resistance than nitrile. <span class="why">Why it matters: right for low-risk, high-frequency-change tasks; wrong for chemical or sharps exposure.</span></dd>
+</dl>
+</section>
+<section class="chapter" id="sources">
+<div class="chapter-kicker">Transparency</div>
+<h1 class="page-title">Sources &amp; Data Quality</h1>
+<p class="lede"><b>Information last checked:</b> 18 August 2026 &middot; <b>Source website:</b> <a href="https://www.mediflex.com.au/" target="_blank" rel="noopener">https://www.mediflex.com.au/</a></p>
+
+<h2>How To Read This Guide's Confidence Levels</h2>
+<div class="card-grid">
+<div class="box info"><div class="box-label">🔵 Website-Confirmed</div>Directly stated on a mediflex.com.au page — product names, prices, materials, pack sizes, certifications, descriptions.</div>
+<div class="box tip"><div class="box-label">🟢 Calculated</div>Unit prices, percentage differences, and price gaps calculated from website-confirmed pack prices and quantities using simple division/subtraction, shown in worked examples.</div>
+<div class="box remember"><div class="box-label">🟡 Interpretation / Recommendation</div>Customer-recommendation sentences, decision trees, and "best used for" guidance are this guide's interpretation of website-confirmed facts — reasonable professional judgement, not a claim from Mediflex itself.</div>
+<div class="box watch"><div class="box-label">🔴 Needs Verification</div>Explicitly flagged throughout wherever pack size, price, or specification data was incomplete, inconsistent, or not published on the page reviewed. Always confirm these details on the live site before quoting a customer.</div>
+</div>
+
+<h2>Category &amp; Collection Sources</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Category</th><th>Source URL</th></tr></thead>
+<tbody>
+<tr><td>All Collections</td><td><a href="https://www.mediflex.com.au/collections" target="_blank" rel="noopener">/collections</a></td></tr>
+<tr><td>All Products</td><td><a href="https://www.mediflex.com.au/collections/all" target="_blank" rel="noopener">/collections/all</a></td></tr>
+<tr><td>Nitrile Gloves</td><td><a href="https://www.mediflex.com.au/collections/nitrile-gloves" target="_blank" rel="noopener">/collections/nitrile-gloves</a></td></tr>
+<tr><td>Latex Gloves</td><td><a href="https://www.mediflex.com.au/collections/latex-gloves-1" target="_blank" rel="noopener">/collections/latex-gloves-1</a></td></tr>
+<tr><td>Vinyl Gloves</td><td><a href="https://www.mediflex.com.au/collections/vinyl-gloves" target="_blank" rel="noopener">/collections/vinyl-gloves</a></td></tr>
+<tr><td>Polychloroprene/Neoprene Gloves</td><td><a href="https://www.mediflex.com.au/collections/neoprene-polychloroprene-gloves" target="_blank" rel="noopener">/collections/neoprene-polychloroprene-gloves</a></td></tr>
+<tr><td>Sterile Gloves</td><td><a href="https://www.mediflex.com.au/collections/sterile-gloves" target="_blank" rel="noopener">/collections/sterile-gloves</a></td></tr>
+<tr><td>Gauntlet Gloves</td><td><a href="https://www.mediflex.com.au/collections/gauntlet-gloves" target="_blank" rel="noopener">/collections/gauntlet-gloves</a></td></tr>
+<tr><td>Gowns</td><td><a href="https://www.mediflex.com.au/collections/gowns" target="_blank" rel="noopener">/collections/gowns</a></td></tr>
+<tr><td>Aprons</td><td><a href="https://www.mediflex.com.au/collections/aprons" target="_blank" rel="noopener">/collections/aprons</a></td></tr>
+<tr><td>Masks</td><td><a href="https://www.mediflex.com.au/collections/disposable-face-masks" target="_blank" rel="noopener">/collections/disposable-face-masks</a></td></tr>
+<tr><td>Eye Protection</td><td><a href="https://www.mediflex.com.au/collections/eye-protection" target="_blank" rel="noopener">/collections/eye-protection</a> <span class="subtle">(collection page returned no filtered products; eyewear items sourced from individual product pages instead)</span></td></tr>
+<tr><td>Walking Aids</td><td><a href="https://www.mediflex.com.au/collections/walking-aids" target="_blank" rel="noopener">/collections/walking-aids</a></td></tr>
+<tr><td>About Us / Company Info</td><td><a href="https://www.mediflex.com.au/pages/about-us" target="_blank" rel="noopener">/pages/about-us</a></td></tr>
+</tbody>
+</table></div>
+<p class="subtle">Individual product pages (40+) were also visited directly for detailed specifications, including but not limited to: mediflex-powder-free-blue-nitrile-exam-gloves, black-storm-powder-free-black-nitrile-gloves, black-wolf-powder-free-black-nitrile-gloves, titan-powder-free-nitrile-examination-gloves, nitrasoft-powder-free-nitrile-gloves, flextra-powder-free-latex-gloves, bioflex-powder-free-long-cuff-latex-gloves-100, mediflex-sensimax-powder-free-latex-examination-gloves-ctn2000, protector-plus-powder-free-blue-vinyl-gloves-mediflex, cleantouch-powder-free-vinyl-examination-gloves, evolution-green-powder-free-neoprene-gloves, nitraflex-sterile-nitrile-gloves-pairs, blue-polyethylene-gloves, impervious-isolation-gown, thumb-gown, disposable-blue-ldpe-apron-1450mm, poly-disposable-aprons, surgical-ear-loop-mask-ctn-20-bx-x-50pcs, clear-lens-over-glasses-safety-glasses, nylon-frame-safety-glasses, dual-head-stethoscope, tourniquet-blue-quick-release, sterile-combine-dressing, breathable-underpad-60x90cm, cpe-shoe-cover, bouffant-caps, and swabs-70-isopropyl-alcohol — all under the mediflex.com.au/products/ path.</p>
+
+<h2>Known Data Gaps</h2>
+<ul>
+<li>The Eye Protection, First Aid, Dressings &amp; Wound Care, Hygiene, and Industrial Gloves collection <em>pages</em> returned no filtered products at research time, even though related individual products exist and were found via the full product catalogue and are documented in this guide.</li>
+<li>Several individual product pages (e.g. Ni Plus Purple Nitrile, Nisense, Niclean, Titan200, generic "Polyethylene Gloves") were only captured at the category-listing level (name + price), not visited individually — their detailed specs are marked "Information not available on the provided website" or "n/a" throughout.</li>
+<li>Pack sizes for several apron, cup, and underpad variants could not be confirmed and are flagged <span class="needs-verify">Needs Verification</span> rather than assumed.</li>
+<li>Stock availability changes constantly — many products were showing "Sold Out" at research time; this does not mean the product is discontinued.</li>
+</ul>
+
+<h2>Data Quality Checklist (Completed Before Publishing)</h2>
+<ul>
+<li>✅ Every product name in this guide was copied from the researched website content, not invented.</li>
+<li>✅ Prices reflect what was captured from the site on 18 August 2026 and may have changed since — always confirm current pricing.</li>
+<li>✅ Unit-price calculations were checked by re-multiplying (unit price × pack quantity ≈ pack price).</li>
+<li>✅ Colours, materials, and certifications are only stated where the source page said so; unconfirmed details are explicitly marked.</li>
+<li>✅ Substitute relationships were limited to products serving a genuinely comparable application, not just the same category.</li>
+<li>✅ Every quiz question's correct answer and explanation was checked against this guide's own product data for consistency.</li>
+<li>⚠ Where the website's own listings contradicted each other (e.g. Nitrasoft's pack size, Sterile Combine Dressing's per-size pricing), this guide flags the discrepancy rather than silently picking one value.</li>
+</ul>
+
+<div class="box tip"><div class="box-label">🟢 Using This Guide Going Forward</div>
+<p>Treat this as a living document. Re-check prices, stock, and pack sizes on <a href="https://www.mediflex.com.au/" target="_blank" rel="noopener">mediflex.com.au</a> periodically, and update this file (or ask for a refreshed version) if the catalogue changes materially.</p>
+</div>
+</section>
+
+<footer class="doc-foot">Mediflex Product Knowledge &amp; Sales Training Guide &middot; Built for internal training use &middot; Source: <a href="https://www.mediflex.com.au/">mediflex.com.au</a> &middot; Information checked 18 August 2026</footer>
+</main>
+
+<script>
+/* ---------- Sidebar toggle ---------- */
+document.getElementById('menuToggle').addEventListener('click',function(){
+  document.getElementById('sidebar').classList.toggle('open');
+});
+document.querySelectorAll('#sidebar a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('sidebar').classList.remove('open');});
+});
+
+/* ---------- Generic Quiz Engine ---------- */
+// Multiple choice / True-False
+document.querySelectorAll('.quiz-item[data-type="mc"]').forEach(function(item){
+  var meta = item.querySelector('.quiz-meta');
+  var correct = meta.getAttribute('data-correct');
+  var explain = meta.getAttribute('data-explain');
+  var fb = item.querySelector('.quiz-feedback');
+  var opts = item.querySelectorAll('.quiz-opt');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(item.classList.contains('answered')) return;
+      item.classList.add('answered');
+      var chosen = btn.getAttribute('data-value');
+      opts.forEach(function(o){
+        o.disabled = true;
+        if(o.getAttribute('data-value') === correct){ o.classList.add('opt-correct'); }
+        else if(o === btn){ o.classList.add('opt-wrong'); }
+      });
+      var isCorrect = (chosen === correct);
+      fb.classList.add('show', isCorrect ? 'ok' : 'bad');
+      fb.innerHTML = '<div class="fb-title">'+(isCorrect ? '✓ Correct' : '✗ Incorrect')+'</div>'+
+        (isCorrect ? '' : '<div><b>Correct answer:</b> '+correct+'</div>')+
+        '<div><b>Explanation:</b> '+explain+'</div>';
+      item.setAttribute('data-result', isCorrect ? 'correct':'incorrect');
+    });
+  });
+});
+
+// Select-all-that-apply
+document.querySelectorAll('.quiz-item[data-type="sata"]').forEach(function(item){
+  var meta = item.querySelector('.quiz-meta');
+  var correctSet = meta.getAttribute('data-correct').split('|').map(function(s){return s.trim();});
+  var explain = meta.getAttribute('data-explain');
+  var fb = item.querySelector('.quiz-feedback');
+  var checkBtn = item.querySelector('.quiz-btn');
+  var boxes = item.querySelectorAll('.quiz-checks input[type=checkbox]');
+  checkBtn.addEventListener('click', function(){
+    if(item.classList.contains('answered')) return;
+    item.classList.add('answered');
+    var chosen = [];
+    boxes.forEach(function(b){ if(b.checked) chosen.push(b.value); b.disabled = true; });
+    var allCorrect = chosen.length === correctSet.length && chosen.every(function(v){return correctSet.indexOf(v) !== -1;});
+    boxes.forEach(function(b){
+      var label = b.parentElement;
+      var inCorrect = correctSet.indexOf(b.value) !== -1;
+      if(b.checked && inCorrect) label.classList.add('chk-correct');
+      else if(!b.checked && inCorrect) label.classList.add('chk-missed');
+      else if(b.checked && !inCorrect) label.classList.add('chk-wrong');
+    });
+    checkBtn.disabled = true;
+    fb.classList.add('show', allCorrect ? 'ok' : 'bad');
+    fb.innerHTML = '<div class="fb-title">'+(allCorrect ? '✓ Correct' : '✗ Not quite')+'</div>'+
+      '<div><b>Correct answer(s):</b> '+correctSet.join(', ')+'</div>'+
+      '<div><b>Explanation:</b> '+explain+'</div>';
+    item.setAttribute('data-result', allCorrect ? 'correct':'incorrect');
+  });
+});
+
+/* ---------- Final Assessment Scoring ---------- */
+var submitBtn = document.getElementById('submitAssessment');
+if(submitBtn){
+  submitBtn.addEventListener('click', function(){
+    var items = document.querySelectorAll('#final .quiz-item');
+    var total = items.length, answered = 0, correct = 0;
+    items.forEach(function(it){
+      if(it.classList.contains('answered')){
+        answered++;
+        if(it.getAttribute('data-result') === 'correct') correct++;
+      }
+    });
+    if(answered < total){
+      alert('Please answer all '+total+' questions before submitting. You have answered '+answered+' of '+total+'.');
+      return;
+    }
+    var pct = Math.round((correct/total)*100);
+    document.getElementById('scoreFill').style.width = pct+'%';
+    var tierText, tierColor;
+    if(pct>=90){tierText='🏆 Product Expert'; tierColor='var(--green)';}
+    else if(pct>=80){tierText='✅ Ready for Customer Interaction'; tierColor='var(--green)';}
+    else if(pct>=70){tierText='🟡 Good — Review Weak Areas'; tierColor='var(--yellow)';}
+    else {tierText='🔴 Repeat Product Training'; tierColor='var(--red)';}
+    var res = document.getElementById('scoreResult');
+    res.classList.add('show');
+    res.innerHTML = '<div class="tier" style="color:'+tierColor+'">'+tierText+'</div><p>You scored <b>'+correct+' / '+total+'</b> ('+pct+'%).</p>';
+    res.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+}
+
+/* ================= Visual & Animation Layer ================= */
+
+// Scroll progress bar
+var progressFill = document.getElementById('progressFill');
+var backToTop = document.getElementById('backToTop');
+function onScroll(){
+  var doc = document.documentElement;
+  var scrollTop = doc.scrollTop || document.body.scrollTop;
+  var scrollHeight = (doc.scrollHeight || document.body.scrollHeight) - doc.clientHeight;
+  var pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+  if(progressFill) progressFill.style.width = pct + '%';
+  if(backToTop){ if(scrollTop > 500) backToTop.classList.add('show'); else backToTop.classList.remove('show'); }
+}
+document.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+if(backToTop){
+  backToTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+}
+
+// Tag scroll-reveal targets automatically (no need to hand-annotate every block)
+var revealSelectors = 'h2, h3, .pcard, .box, .scenario, .tree, .map .branch, .table-wrap, .quiz-item, .review-block, .glossary dt';
+document.querySelectorAll(revealSelectors).forEach(function(el){ el.classList.add('reveal-up'); });
+
+var revealObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      entry.target.classList.add('in-view');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.08, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal-up').forEach(function(el){ revealObserver.observe(el); });
+
+// Animated stat counters
+var statObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(!entry.isIntersecting) return;
+    statObserver.unobserve(entry.target);
+    var nums = entry.target.querySelectorAll('.stat-num');
+    nums.forEach(function(num){
+      var target = parseInt(num.getAttribute('data-count'), 10) || 0;
+      var suffix = num.getAttribute('data-suffix') || '';
+      var startTime = null;
+      var duration = 1400;
+      function step(ts){
+        if(!startTime) startTime = ts;
+        var progress = Math.min((ts - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        num.textContent = Math.round(eased * target) + (progress === 1 ? suffix : '');
+        if(progress < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  });
+}, {threshold:0.4});
+var statsStripEl = document.querySelector('.stats-strip');
+if(statsStripEl) statObserver.observe(statsStripEl);
+
+// Sidebar active-section highlighting
+var navLinks = Array.prototype.slice.call(document.querySelectorAll('#sidebar a[href^="#"]'));
+var navSections = navLinks.map(function(a){
+  var id = a.getAttribute('href').slice(1);
+  return {link:a, el:document.getElementById(id)};
+}).filter(function(s){ return s.el; });
+
+var sectionObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    var match = navSections.find(function(s){ return s.el === entry.target; });
+    if(!match) return;
+    if(entry.isIntersecting){
+      navLinks.forEach(function(a){ a.classList.remove('active'); });
+      match.link.classList.add('active');
+    }
+  });
+}, {threshold:0, rootMargin:'-15% 0px -70% 0px'});
+navSections.forEach(function(s){ sectionObserver.observe(s.el); });
+</script>
+</body>
+</html>
